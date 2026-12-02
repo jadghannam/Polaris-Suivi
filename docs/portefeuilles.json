@@ -17,7 +17,7 @@
  "univers": {
   "monde": {
    "nb_titres": 1879,
-   "nb_classes": 666,
+   "nb_classes": 669,
    "par_region": false
   },
   "europe": {
@@ -37,7 +37,7 @@
   },
   "monde-regions": {
    "nb_titres": 1879,
-   "nb_classes": 686,
+   "nb_classes": 689,
    "par_region": true
   }
  },
