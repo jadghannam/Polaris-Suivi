@@ -1,274 +1,206 @@
 Ticker,Societe,Indice,motif
 JPM,Jpmorgan Chase & Co,MSCI World,secteur exclu : Financials
 BRK-B,Berkshire Hathaway Inc Class B,MSCI World,secteur exclu : Financials
-V,Visa Class A,MSCI World,secteur exclu : Financials
 MA,Mastercard Class A,MSCI World,secteur exclu : Financials
 BAC,Bank Of America,MSCI World,secteur exclu : Financials
 HSBA.L,Hsbc Holdings Plc,MSCI World,secteur exclu : Financials
-RY.TO,Royal Bank Of Canada,MSCI World,secteur exclu : Financials
 GS,Goldman Sachs Group,MSCI World,secteur exclu : Financials
-WFC,Wells Fargo,MSCI World,secteur exclu : Financials
 8306.T,Mitsubishi Ufj Financial Group,MSCI World,secteur exclu : Financials
 MS,Morgan Stanley,MSCI World,secteur exclu : Financials
 C,Citigroup,MSCI World,secteur exclu : Financials
-TD.TO,Toronto Dominion,MSCI World,secteur exclu : Financials
-ALV.DE,Allianz,MSCI World,secteur exclu : Financials
 CBA.AX,Commonwealth Bank Of Australia,MSCI World,secteur exclu : Financials
+ALV.DE,Allianz,MSCI World,secteur exclu : Financials
 BLK,Blackrock,MSCI World,secteur exclu : Financials
-SAN.MC,Banco Santander,MSCI World,secteur exclu : Financials
-WELL,Welltower,MSCI World,secteur exclu : Real Estate
 AXP,American Express,MSCI World,secteur exclu : Financials
-UBSG.SW,Ubs Group Ag,MSCI World,secteur exclu : Financials
-SCHW,Charles Schwab,MSCI World,secteur exclu : Financials
+SAN.MC,Banco Santander,MSCI World,secteur exclu : Financials
 8316.T,Sumitomo Mitsui Financial Group,MSCI World,secteur exclu : Financials
-SPGI,S&P Global,MSCI World,secteur exclu : Financials
-BBVA.MC,Banco Bilbao Vizcaya Argentaria,MSCI World,secteur exclu : Financials
 PGR,Progressive,MSCI World,secteur exclu : Financials
+BBVA.MC,Banco Bilbao Vizcaya Argentaria,MSCI World,secteur exclu : Financials
 CB,Chubb,MSCI World,secteur exclu : Financials
-UCG.MI,Unicredit,MSCI World,secteur exclu : Financials
-8411.T,Mizuho Financial Group,MSCI World,secteur exclu : Financials
-BMO.TO,Bank Of Montreal,MSCI World,secteur exclu : Financials
 PLD,Prologis Reit,MSCI World,secteur exclu : Real Estate
+8411.T,Mizuho Financial Group,MSCI World,secteur exclu : Financials
 CME,Cme Group Class A,MSCI World,secteur exclu : Financials
-BNS.TO,Bank Of Nova Scotia,MSCI World,secteur exclu : Financials
-COF,Capital One Financial Corp,MSCI World,secteur exclu : Financials
-ZURN.SW,Zurich Insurance Group Ag,MSCI World,secteur exclu : Financials
+BMO.TO,Bank Of Montreal,MSCI World,secteur exclu : Financials
 D05.SI,Dbs Group Holdings Ltd,MSCI World,secteur exclu : Financials
+COF,Capital One Financial Corp,MSCI World,secteur exclu : Financials
+BNS.TO,Bank Of Nova Scotia,MSCI World,secteur exclu : Financials
+8766.T,Tokio Marine Holdings,MSCI World,secteur exclu : Financials
 CM.TO,Canadian Imperial Bank Of Commerce,MSCI World,secteur exclu : Financials
 EQIX,Equinix Reit,MSCI World,secteur exclu : Real Estate
-BNP.PA,Bnp Paribas Sa,MSCI World,secteur exclu : Financials
-1299.HK,Aia Group,MSCI World,secteur exclu : Financials
-BNY,Bank Of New York Mellon Corp,MSCI World,secteur exclu : Financials
-8766.T,Tokio Marine Holdings,MSCI World,secteur exclu : Financials
-ICE,Intercontinental Exchange Inc,MSCI World,secteur exclu : Financials
-INGA.AS,Ing Groep,MSCI World,secteur exclu : Financials
 MRSH,Marsh,MSCI World,secteur exclu : Financials
-ISP.MI,Intesa Sanpaolo,MSCI World,secteur exclu : Financials
-USB,Us Bancorp,MSCI World,secteur exclu : Financials
-PNC,Pnc Financial Services Group,MSCI World,secteur exclu : Financials
-AMT,American Tower Reit,MSCI World,secteur exclu : Real Estate
+BNP.PA,Bnp Paribas Sa,MSCI World,secteur exclu : Financials
+BNY,Bank Of New York Mellon Corp,MSCI World,secteur exclu : Financials
+1299.HK,Aia Group,MSCI World,secteur exclu : Financials
+ICE,Intercontinental Exchange Inc,MSCI World,secteur exclu : Financials
 BX,Blackstone,MSCI World,secteur exclu : Financials
-WBC.AX,Westpac Banking Corporation,MSCI World,secteur exclu : Financials
-TRV,Travelers Companies,MSCI World,secteur exclu : Financials
-CS.PA,Axa Sa,MSCI World,secteur exclu : Financials
-MUV2.DE,Muenchener Rueckversicherungs-Gese,MSCI World,secteur exclu : Financials
-BN.TO,Brookfield Class A,MSCI World,secteur exclu : Financials
-NAB.AX,National Australia Bank,MSCI World,secteur exclu : Financials
+INGA.AS,Ing Groep,MSCI World,secteur exclu : Financials
+PNC,Pnc Financial Services Group,MSCI World,secteur exclu : Financials
+ISP.MI,Intesa Sanpaolo,MSCI World,secteur exclu : Financials
+AMT,American Tower Reit,MSCI World,secteur exclu : Real Estate
 ANZ.AX,Anz Group Holdings,MSCI World,secteur exclu : Financials
+CS.PA,Axa Sa,MSCI World,secteur exclu : Financials
+NAB.AX,National Australia Bank,MSCI World,secteur exclu : Financials
+MUV2.DE,Muenchener Rueckversicherungs-Gese,MSCI World,secteur exclu : Financials
 BARC.L,Barclays Plc,MSCI World,secteur exclu : Financials
-INVE-B.ST,Investor Class B,MSCI World,secteur exclu : Financials
 MFC.TO,Manulife Financial,MSCI World,secteur exclu : Financials
 MCO,Moodys Corp,MSCI World,secteur exclu : Financials
-SPG,Simon Property Group Reit Inc,MSCI World,secteur exclu : Real Estate
-LLOY.L,Lloyds Banking Group Plc,MSCI World,secteur exclu : Financials
-O39.SI,Oversea-Chinese Banking,MSCI World,secteur exclu : Financials
+INVE-B.ST,Investor Class B,MSCI World,secteur exclu : Financials
 AJG,Arthur J Gallagher,MSCI World,secteur exclu : Financials
-DLR,Digital Realty Trust Reit,MSCI World,secteur exclu : Real Estate
-ALL,Allstate Corp,MSCI World,secteur exclu : Financials
-DB1.DE,Deutsche Boerse Ag,MSCI World,secteur exclu : Financials
-DBK.DE,Deutsche Bank Ag,MSCI World,secteur exclu : Financials
-TFC,Truist Financial,MSCI World,secteur exclu : Financials
+LLOY.L,Lloyds Banking Group Plc,MSCI World,secteur exclu : Financials
 AON,Aon Plc Class A,MSCI World,secteur exclu : Financials
-NWG.L,Natwest Group Plc,MSCI World,secteur exclu : Financials
-MQG.AX,Macquarie Group Ltd Def,MSCI World,secteur exclu : Financials
-HOOD,Robinhood Markets Class A,MSCI World,secteur exclu : Financials
-KKR,Kkr And Co Inc,MSCI World,secteur exclu : Financials
-NDA-FI.HE,Nordea Bank,MSCI World,secteur exclu : Financials
+O39.SI,Oversea-Chinese Banking,MSCI World,secteur exclu : Financials
+ALL,Allstate Corp,MSCI World,secteur exclu : Financials
+DLR,Digital Realty Trust Reit,MSCI World,secteur exclu : Real Estate
+DB1.DE,Deutsche Boerse Ag,MSCI World,secteur exclu : Financials
 LSEG.L,London Stock Exchange Group Plc,MSCI World,secteur exclu : Financials
+KKR,Kkr And Co Inc,MSCI World,secteur exclu : Financials
+DBK.DE,Deutsche Bank Ag,MSCI World,secteur exclu : Financials
+MQG.AX,Macquarie Group Ltd Def,MSCI World,secteur exclu : Financials
+O,Realty Income Reit,MSCI World,secteur exclu : Real Estate
 AFL,Aflac,MSCI World,secteur exclu : Financials
 MET,Metlife,MSCI World,secteur exclu : Financials
-PSA,Public Storage Reit,MSCI World,secteur exclu : Real Estate
-O,Realty Income Reit,MSCI World,secteur exclu : Real Estate
-SREN.SW,Swiss Re Ag,MSCI World,secteur exclu : Financials
+NDA-FI.HE,Nordea Bank,MSCI World,secteur exclu : Financials
+HOOD,Robinhood Markets Class A,MSCI World,secteur exclu : Financials
 APO,Apollo Global Management,MSCI World,secteur exclu : Financials
-STT,State Street,MSCI World,secteur exclu : Financials
-PYPL,Paypal Holdings,MSCI World,secteur exclu : Financials
 NDAQ,Nasdaq Inc,MSCI World,secteur exclu : Financials
+PYPL,Paypal Holdings,MSCI World,secteur exclu : Financials
 GLE.PA,Societe Generale Sa,MSCI World,secteur exclu : Financials
-0388.HK,Hong Kong Exchanges And Clearing,MSCI World,secteur exclu : Financials
 MSCI,Msci,MSCI World,secteur exclu : Financials
-CABK.MC,Caixabank Sa,MSCI World,secteur exclu : Financials
-FITB,Fifth Third Bancorp,MSCI World,secteur exclu : Financials
+0388.HK,Hong Kong Exchanges And Clearing,MSCI World,secteur exclu : Financials
 AIG,American International Group,MSCI World,secteur exclu : Financials
-VMRK,Vivmark Residential,MSCI World,secteur exclu : Real Estate
+FITB,Fifth Third Bancorp,MSCI World,secteur exclu : Financials
 AMP,Ameriprise Finance Inc,MSCI World,secteur exclu : Financials
-XYZ,Block Class A,MSCI World,secteur exclu : Financials
+CABK.MC,Caixabank Sa,MSCI World,secteur exclu : Financials
 8750.T,Daiichi Life Group,MSCI World,secteur exclu : Financials
-VTR,Ventas Reit,MSCI World,secteur exclu : Real Estate
-PRU,Prudential Financial Inc,MSCI World,secteur exclu : Financials
-HIG,Hartford Insurance Group,MSCI World,secteur exclu : Financials
-8630.T,Sompo Holdings,MSCI World,secteur exclu : Financials
+XYZ,Block Class A,MSCI World,secteur exclu : Financials
 8725.T,Ms&Ad Insurance Group Holdings,MSCI World,secteur exclu : Financials
 8591.T,Orix,MSCI World,secteur exclu : Financials
-GMG.AX,Goodman Group Units,MSCI World,secteur exclu : Real Estate
+8630.T,Sompo Holdings,MSCI World,secteur exclu : Financials
 CBRE,Cbre Group Class A,MSCI World,secteur exclu : Real Estate
-SLF.TO,Sun Life Financial Inc,MSCI World,secteur exclu : Financials
-EBS.VI,Erste Group Bank Ag,MSCI World,secteur exclu : Financials
-CCI,Crown Castle Inc,MSCI World,secteur exclu : Real Estate
-ACGL,Arch Capital Group,MSCI World,secteur exclu : Financials
+PRU,Prudential Financial Inc,MSCI World,secteur exclu : Financials
+HIG,Hartford Insurance Group,MSCI World,secteur exclu : Financials
 FFH.TO,Fairfax Financial Holdings Sub Vot,MSCI World,secteur exclu : Financials
-G.MI,Assicurazioni Generali,MSCI World,secteur exclu : Financials
+GMG.AX,Goodman Group Units,MSCI World,secteur exclu : Real Estate
 CBOE,Cboe Global Markets,MSCI World,secteur exclu : Financials
-U11.SI,United Overseas Bank,MSCI World,secteur exclu : Financials
-III.L,3I Group Fund Plc,MSCI World,secteur exclu : Financials
-SWED-A.ST,Swedbank,MSCI World,secteur exclu : Financials
+ACGL,Arch Capital Group,MSCI World,secteur exclu : Financials
+CCI,Crown Castle,MSCI World,secteur exclu : Real Estate
+EBS.VI,Erste Group Bank Ag,MSCI World,secteur exclu : Financials
+G.MI,Assicurazioni Generali,MSCI World,secteur exclu : Financials
 7182.T,Japan Post Bank Ltd,MSCI World,secteur exclu : Financials
-PRU.L,Prudential Plc,MSCI World,secteur exclu : Financials
-IBKR,Interactive Brokers Group Inc Clas,MSCI World,secteur exclu : Financials
-FISV,Fiserv Inc,MSCI World,secteur exclu : Financials
-POW.TO,Power Corporation Of Canada,MSCI World,secteur exclu : Financials
-LUMI.TA,Bank Leumi Le Israel,MSCI World,secteur exclu : Financials
-IFC.TO,Intact Financial Corp,MSCI World,secteur exclu : Financials
-DANSKE.CO,Danske Bank,MSCI World,secteur exclu : Financials
-SEB-A.ST,Skandinaviska Enskilda Banken,MSCI World,secteur exclu : Financials
-NTRS,Northern Trust,MSCI World,secteur exclu : Financials
-IRM,Iron Mountain Inc,MSCI World,secteur exclu : Real Estate
-SLHN.SW,Swiss Life Holding Ag,MSCI World,secteur exclu : Financials
-MTB,M&T Bank,MSCI World,secteur exclu : Financials
-CPAY,Corpay,MSCI World,secteur exclu : Financials
 WTW,Willis Towers Watson,MSCI World,secteur exclu : Financials
-HBAN,Huntington Bancshares Inc,MSCI World,secteur exclu : Financials
+III.L,3I Group Fund Plc,MSCI World,secteur exclu : Financials
+IFC.TO,Intact Financial Corp,MSCI World,secteur exclu : Financials
+LUMI.TA,Bank Leumi Le Israel,MSCI World,secteur exclu : Financials
+DANSKE.CO,Danske Bank,MSCI World,secteur exclu : Financials
+CPAY,Corpay,MSCI World,secteur exclu : Financials
+IBKR,Interactive Brokers Group Inc Clas,MSCI World,secteur exclu : Financials
 EXR,Extra Space Storage Reit,MSCI World,secteur exclu : Real Estate
+FISV,Fiserv,MSCI World,secteur exclu : Financials
+IRM,Iron Mountain Inc,MSCI World,secteur exclu : Real Estate
+MTB,M&T Bank,MSCI World,secteur exclu : Financials
 RJF,Raymond James,MSCI World,secteur exclu : Financials
-AV.L,Aviva Plc,MSCI World,secteur exclu : Financials
-COIN,Coinbase Global Class A,MSCI World,secteur exclu : Financials
-KBC.BR,Kbc Groep,MSCI World,secteur exclu : Financials
 ARES,Ares Management Class A,MSCI World,secteur exclu : Financials
-DNB.OL,Dnb Bank,MSCI World,secteur exclu : Financials
+AV.L,Aviva Plc,MSCI World,secteur exclu : Financials
+HBAN,Huntington Bancshares Inc,MSCI World,secteur exclu : Financials
+QBE.AX,Qbe Insurance Group,MSCI World,secteur exclu : Financials
 8802.T,Mitsubishi Estate Co Ltd,MSCI World,secteur exclu : Real Estate
-SYF,Synchrony Financial,MSCI World,secteur exclu : Financials
-8604.T,Nomura Holdings,MSCI World,secteur exclu : Financials
-POLI.TA,Bank Hapoalim Bm,MSCI World,secteur exclu : Financials
+KBC.BR,Kbc Groep,MSCI World,secteur exclu : Financials
+DNB.OL,Dnb Bank,MSCI World,secteur exclu : Financials
 CINF,Cincinnati Financial,MSCI World,secteur exclu : Financials
 PFG,Principal Financial Group Inc,MSCI World,secteur exclu : Financials
-QBE.AX,Qbe Insurance Group,MSCI World,secteur exclu : Financials
+8604.T,Nomura Holdings,MSCI World,secteur exclu : Financials
 8801.T,Mitsui Fudosan,MSCI World,secteur exclu : Real Estate
-ABN.AS,Abn Amro Bank Nv,MSCI World,secteur exclu : Financials
-CFG,Citizens Financial Group Inc,MSCI World,secteur exclu : Financials
-CBK.DE,Commerzbank Ag,MSCI World,secteur exclu : Financials
-2388.HK,Boc Hong Kong Holdings Ltd,MSCI World,secteur exclu : Financials
-RF,Regions Financial,MSCI World,secteur exclu : Financials
-8308.T,Resona Holdings,MSCI World,secteur exclu : Financials
-MKL,Markel Group,MSCI World,secteur exclu : Financials
 SAMPO.HE,Sampo Class A,MSCI World,secteur exclu : Financials
-VICI,Vici Pptys Inc,MSCI World,secteur exclu : Real Estate
+MKL,Markel Group,MSCI World,secteur exclu : Financials
 8309.T,Sumitomo Mitsui Trust Group,MSCI World,secteur exclu : Financials
-BMPS.MI,Banca Monte Dei Paschi Di Siena Sp,MSCI World,secteur exclu : Financials
+ABN.AS,Abn Amro Bank Nv,MSCI World,secteur exclu : Financials
+8308.T,Resona Holdings,MSCI World,secteur exclu : Financials
+CFG,Citizens Financial Group Inc,MSCI World,secteur exclu : Financials
 6178.T,Japan Post Holdings Ltd,MSCI World,secteur exclu : Financials
-LPLA,Lpl Financial Holdings,MSCI World,secteur exclu : Financials
-PST.MI,Poste Italiane,MSCI World,secteur exclu : Financials
-ADYEN.AS,Adyen,MSCI World,secteur exclu : Financials
-NN.AS,Nn Group,MSCI World,secteur exclu : Financials
-SHB-A.ST,Svenska Handelsbanken-A Shs,MSCI World,secteur exclu : Financials
-LGEN.L,Legal And General Group Plc,MSCI World,secteur exclu : Financials
-A5G.IR,Aib Group Plc,MSCI World,secteur exclu : Financials
+2388.HK,Boc Hong Kong Holdings Ltd,MSCI World,secteur exclu : Financials
 GPN,Global Payments Inc,MSCI World,secteur exclu : Financials
-BIRG.IR,Bank Of Ireland Group Plc,MSCI World,secteur exclu : Financials
-BPE.MI,Bper Banca,MSCI World,secteur exclu : Financials
-SAB.MC,Banco De Sabadell,MSCI World,secteur exclu : Financials
+BMPS.MI,Banca Monte Dei Paschi Di Siena Sp,MSCI World,secteur exclu : Financials
+LPLA,Lpl Financial Holdings,MSCI World,secteur exclu : Financials
+NN.AS,Nn Group,MSCI World,secteur exclu : Financials
+ADYEN.AS,Adyen,MSCI World,secteur exclu : Financials
+BAM.TO,Brookfield Asset Management Voting,MSCI World,secteur exclu : Financials
+BRO,Brown & Brown Inc,MSCI World,secteur exclu : Financials
+COIN,Coinbase Global Class A,MSCI World,secteur exclu : Financials
+LGEN.L,Legal And General Group Plc,MSCI World,secteur exclu : Financials
+SYF,Synchrony Financial,MSCI World,secteur exclu : Financials
+A5G.IR,Aib Group Plc,MSCI World,secteur exclu : Financials
 HBAN.SW,Helvetia Baloise Holding N Ag,MSCI World,secteur exclu : Financials
 0016.HK,Sun Hung Kai Properties Ltd,MSCI World,secteur exclu : Real Estate
-BRO,Brown & Brown Inc,MSCI World,secteur exclu : Financials
-BAM.TO,Brookfield Asset Management Voting,MSCI World,secteur exclu : Financials
+BIRG.IR,Bank Of Ireland Group Plc,MSCI World,secteur exclu : Financials
 TROW,T Rowe Price Group,MSCI World,secteur exclu : Financials
-KEY,Keycorp,MSCI World,secteur exclu : Financials
+BPE.MI,Bper Banca,MSCI World,secteur exclu : Financials
 L,Loews,MSCI World,secteur exclu : Financials
-SBAC,Sba Communications Reit Corp Class,MSCI World,secteur exclu : Real Estate
-BAMI.MI,Banco Bpm,MSCI World,secteur exclu : Financials
-BAER.SW,Julius Baer Gruppe Ag,MSCI World,secteur exclu : Financials
+KEY,Keycorp,MSCI World,secteur exclu : Financials
 HNR1.DE,Hannover Rueck,MSCI World,secteur exclu : Financials
-PGHN.SW,Partners Group Holding Ag,MSCI World,secteur exclu : Financials
 ACA.PA,Credit Agricole Sa,MSCI World,secteur exclu : Financials
-FCNCA,First Citizens Bancshares Class A,MSCI World,secteur exclu : Financials
 EG,Everest Group,MSCI World,secteur exclu : Financials
+BAMI.MI,Banco Bpm,MSCI World,secteur exclu : Financials
 AFRM,Affirm Holdings Class A,MSCI World,secteur exclu : Financials
-SOFI,Sofi Technologies,MSCI World,secteur exclu : Financials
-WRB,Wr Berkley,MSCI World,secteur exclu : Financials
-FBK.MI,Finecobank Banca Fineco,MSCI World,secteur exclu : Financials
-1925.T,Daiwa House Industry,MSCI World,secteur exclu : Real Estate
-EQT.ST,Eqt,MSCI World,secteur exclu : Financials
-SUN.AX,Suncorp Group,MSCI World,secteur exclu : Financials
+PGHN.SW,Partners Group Holding Ag,MSCI World,secteur exclu : Financials
+FCNCA,First Citizens Bancshares Class A,MSCI World,secteur exclu : Financials
 ESS,Essex Property Trust Reit,MSCI World,secteur exclu : Real Estate
+INVH,Invitation Homes,MSCI World,secteur exclu : Real Estate
+BAER.SW,Julius Baer Gruppe Ag,MSCI World,secteur exclu : Financials
 GWO.TO,Great West Lifeco Inc,MSCI World,secteur exclu : Financials
 KIM,Kimco Realty Reit Corp,MSCI World,secteur exclu : Real Estate
 8795.T,T&D Holdings,MSCI World,secteur exclu : Financials
-INVH,Invitation Homes,MSCI World,secteur exclu : Real Estate
-FIS,Fidelity National Information Serv,MSCI World,secteur exclu : Financials
-REG,Regency Centers Reit Corp,MSCI World,secteur exclu : Real Estate
-PNFP,Pinnacle Financial Partners,MSCI World,secteur exclu : Financials
-MAA,Mid America Apartment Communities,MSCI World,secteur exclu : Real Estate
-TOST,Toast Class A,MSCI World,secteur exclu : Financials
-0823.HK,Link Real Estate Investment Trust,MSCI World,secteur exclu : Real Estate
+1925.T,Daiwa House Industry,MSCI World,secteur exclu : Real Estate
+FBK.MI,Finecobank Banca Fineco,MSCI World,secteur exclu : Financials
+EQT.ST,Eqt,MSCI World,secteur exclu : Financials
+IAG.AX,Insurance Australia Group,MSCI World,secteur exclu : Financials
 8601.T,Daiwa Securities Group,MSCI World,secteur exclu : Financials
 8830.T,Sumitomo Realty & Development,MSCI World,secteur exclu : Real Estate
-AGS.BR,Ageas,MSCI World,secteur exclu : Financials
-IAG.AX,Insurance Australia Group,MSCI World,secteur exclu : Financials
-WY,Weyerhaeuser Reit,MSCI World,secteur exclu : Real Estate
-BG.VI,Bawag Group Ag,MSCI World,secteur exclu : Financials
-SPSN.SW,Swiss Prime Site Ag,MSCI World,secteur exclu : Real Estate
-SGRO.L,Segro Reit Plc,MSCI World,secteur exclu : Real Estate
-1113.HK,Ck Asset Holdings Ltd,MSCI World,secteur exclu : Real Estate
-SUI,Sun Communities Reit Inc,MSCI World,secteur exclu : Real Estate
-TW,Tradeweb Markets Inc Class A,MSCI World,secteur exclu : Financials
-VNA.DE,Vonovia Se,MSCI World,secteur exclu : Real Estate
-SCG.AX,Scentre Group,MSCI World,secteur exclu : Real Estate
+0823.HK,Link Real Estate Investment Trust,MSCI World,secteur exclu : Real Estate
 8697.T,Japan Exchange Group,MSCI World,secteur exclu : Financials
+1113.HK,Ck Asset Holdings Ltd,MSCI World,secteur exclu : Real Estate
+FIS,Fidelity National Information Serv,MSCI World,secteur exclu : Financials
+SPSN.SW,Swiss Prime Site Ag,MSCI World,secteur exclu : Real Estate
+AGS.BR,Ageas,MSCI World,secteur exclu : Financials
 AGN.AS,Aegon,MSCI World,secteur exclu : Financials
-WPC,W. P. Carey Reit,MSCI World,secteur exclu : Real Estate
-URW.PA,Unibail Rodamco We Stapled Units,MSCI World,secteur exclu : Real Estate
+CBK.DE,Commerzbank Ag,MSCI World,secteur exclu : Financials
 ASRNL.AS,Asr Nederland,MSCI World,secteur exclu : Financials
-UNI.MI,Unipol Assicurazioni Spa,MSCI World,secteur exclu : Financials
 ADM.L,Admiral Group Plc,MSCI World,secteur exclu : Financials
-RKT,Rocket Companies Inc Class A,MSCI World,secteur exclu : Financials
+BG.VI,Bawag Group Ag,MSCI World,secteur exclu : Financials
 ENX.PA,Euronext Nv,MSCI World,secteur exclu : Financials
+IAG.TO,Ia Financial Inc,MSCI World,secteur exclu : Financials
+PHOE.TA,Phoenix Financial Ltd,MSCI World,secteur exclu : Financials
 8473.T,Sbi Holdings Inc,MSCI World,secteur exclu : Financials
 DSCT.TA,Israel Discount Bank Ltd,MSCI World,secteur exclu : Financials
-IAG.TO,Ia Financial Inc,MSCI World,secteur exclu : Financials
-X.TO,Tmx Group Ltd,MSCI World,secteur exclu : Financials
-NLY,Annaly Capital Management Reit,MSCI World,secteur exclu : Financials
-PHOE.TA,Phoenix Financial Ltd,MSCI World,secteur exclu : Financials
-BKT.MC,Bankinter,MSCI World,secteur exclu : Financials
-FNF,Fidelity National Financial Inc,MSCI World,secteur exclu : Financials
 MNG.L,M&G Plc,MSCI World,secteur exclu : Financials
 BCP.LS,Banco Comercial Portugues Sa,MSCI World,secteur exclu : Financials
+BKT.MC,Bankinter,MSCI World,secteur exclu : Financials
 7186.T,Yokohama Financial Group,MSCI World,secteur exclu : Financials
-S68.SI,Singapore Exchange,MSCI World,secteur exclu : Financials
-CRCL,Circle Internet Group Inc Class A,MSCI World,secteur exclu : Financials
-CG,Carlyle Group Inc,MSCI World,secteur exclu : Financials
-RBI.VI,Raiffeisen Bank International Ag,MSCI World,secteur exclu : Financials
-MPL.AX,Medibank Private,MSCI World,secteur exclu : Financials
 TLX.DE,Talanx Ag,MSCI World,secteur exclu : Financials
+LI.PA,Klepierre Reit Sa,MSCI World,secteur exclu : Real Estate
+MPL.AX,Medibank Private,MSCI World,secteur exclu : Financials
+EXO.AS,Exor Nv,MSCI World,secteur exclu : Financials
 CRBG,Corebridge Financial Inc,MSCI World,secteur exclu : Financials
 MZTF.TA,Mizrahi Tefahot Bank Ltd,MSCI World,secteur exclu : Financials
-EXO.AS,Exor Nv,MSCI World,secteur exclu : Financials
-LI.PA,Klepierre Reit Sa,MSCI World,secteur exclu : Real Estate
-TRYG.CO,Tryg,MSCI World,secteur exclu : Financials
+H78.SI,Hongkong Land Holdings Ltd,MSCI World,secteur exclu : Real Estate
 8331.T,Chiba Bank,MSCI World,secteur exclu : Financials
 GBLB.BR,Groupe Bruxelles Lambert Nv,MSCI World,secteur exclu : Financials
-H78.SI,Hongkong Land Holdings Ltd,MSCI World,secteur exclu : Real Estate
-8593.T,Mitsubishi Hc Capital Inc,MSCI World,secteur exclu : Financials
-SOL.AX,Washington H Soul Pattinson & Comp,MSCI World,secteur exclu : Financials
-INDU-A.ST,Industrivarden A,MSCI World,secteur exclu : Financials
-ASX.AX,Asx Ltd,MSCI World,secteur exclu : Financials
-INDU-C.ST,Industrivarden Series,MSCI World,secteur exclu : Financials
 HARL.TA,Harel Insurance Investments & Fina,MSCI World,secteur exclu : Financials
+ASX.AX,Asx Ltd,MSCI World,secteur exclu : Financials
+8593.T,Mitsubishi Hc Capital Inc,MSCI World,secteur exclu : Financials
+CRCL,Circle Internet Group Inc Class A,MSCI World,secteur exclu : Financials
+INDU-A.ST,Industrivarden A,MSCI World,secteur exclu : Financials
+INDU-C.ST,Industrivarden Series,MSCI World,secteur exclu : Financials
 IFT.NZ,Infratil Ltd,MSCI World,secteur exclu : Financials
-SDLF.L,Standard Life Plc,MSCI World,secteur exclu : Financials
-WISE.L,Wise Plc Class A,MSCI World,secteur exclu : Financials
 0012.HK,Henderson Land Development Ltd,MSCI World,secteur exclu : Real Estate
-FUTU,Futu Holdings Adr,MSCI World,secteur exclu : Financials
 GJF.OL,Gjensidige Forsikring,MSCI World,secteur exclu : Financials
-LAND.L,Land Securities Group Reit Plc,MSCI World,secteur exclu : Real Estate
 AMUN.PA,Amundi Sa,MSCI World,secteur exclu : Financials
-8951.T,Nippon Building Fund Reit,MSCI World,secteur exclu : Real Estate
-BMED.MI,Banca Mediolanum,MSCI World,secteur exclu : Financials
+FUTU,Futu Holdings Adr,MSCI World,secteur exclu : Financials
+LAND.L,Land Securities Group Reit Plc,MSCI World,secteur exclu : Real Estate
 IGM.TO,Igm Financial Inc,MSCI World,secteur exclu : Financials
-1878.T,Daito Trust Construction Ltd,MSCI World,secteur exclu : Real Estate
-VCX.AX,Vicinity Centres,MSCI World,secteur exclu : Real Estate
+BMED.MI,Banca Mediolanum,MSCI World,secteur exclu : Financials
 3003.T,Hulic,MSCI World,secteur exclu : Real Estate
 1997.HK,Wharf Real Estate Investment Compa,MSCI World,secteur exclu : Real Estate
 0083.HK,Sino Land Ltd,MSCI World,secteur exclu : Real Estate
-LUND-B.ST,Lundbergforetagen Class B,MSCI World,secteur exclu : Financials
 0939.HK,China Construction Bank Corp H,MSCI EM,secteur exclu : Financials
 HDFCBANK.NS,Hdfc Bank,MSCI EM,secteur exclu : Financials
 ICICIBANK.NS,Icici Bank,MSCI EM,secteur exclu : Financials
@@ -276,257 +208,254 @@ ICICIBANK.NS,Icici Bank,MSCI EM,secteur exclu : Financials
 3988.HK,Bank Of China Ltd H,MSCI EM,secteur exclu : Financials
 1120.SR,Al Rajhi Bank,MSCI EM,secteur exclu : Financials
 2318.HK,Ping An Insurance (Group) Co Of Ch,MSCI EM,secteur exclu : Financials
-2881.TW,Fubon Financial Holding,MSCI EM,secteur exclu : Financials
 105560.KS,Kb Financial Group,MSCI EM,secteur exclu : Financials
-2891.TW,Ctbc Financial Holding,MSCI EM,secteur exclu : Financials
-2882.TW,Cathay Financial Holding,MSCI EM,secteur exclu : Financials
+2881.TW,Fubon Financial Holding,MSCI EM,secteur exclu : Financials
 AXISBANK.NS,Axis Bank,MSCI EM,secteur exclu : Financials
-1180.SR,The Saudi National Bank,MSCI EM,secteur exclu : Financials
-BAJFINANCE.NS,Bajaj Finance,MSCI EM,secteur exclu : Financials
-FSR.JO,Firstrand Ltd,MSCI EM,secteur exclu : Financials
+2891.TW,Ctbc Financial Holding,MSCI EM,secteur exclu : Financials
 KOTAKBANK.NS,Kotak Mahindra Bank Ltd,MSCI EM,secteur exclu : Financials
+BAJFINANCE.NS,Bajaj Finance,MSCI EM,secteur exclu : Financials
+1180.SR,The Saudi National Bank,MSCI EM,secteur exclu : Financials
+2882.TW,Cathay Financial Holding,MSCI EM,secteur exclu : Financials
 KFH.KW,Kuwait Finance House,MSCI EM,secteur exclu : Financials
-OTP.BD,Otp Bank,MSCI EM,secteur exclu : Financials
-GFNORTEO.MX,Gpo Finance Banorte,MSCI EM,secteur exclu : Financials
-2887.TW,Ts Financial Holding,MSCI EM,secteur exclu : Financials
 055550.KS,Shinhan Financial Group,MSCI EM,secteur exclu : Financials
+FSR.JO,Firstrand Ltd,MSCI EM,secteur exclu : Financials
 3968.HK,China Merchants Bank H,MSCI EM,secteur exclu : Financials
-PKO.WA,Powszechna Kasa Oszczednosci Bank,MSCI EM,secteur exclu : Financials
-CPI.JO,Capitec Shs,MSCI EM,secteur exclu : Financials
-BAP,Credicorp Ltd,MSCI EM,secteur exclu : Financials
-SBK.JO,Standard Bank Group,MSCI EM,secteur exclu : Financials
+OTP.BD,Otp Bank,MSCI EM,secteur exclu : Financials
 086790.KS,Hana Financial Group,MSCI EM,secteur exclu : Financials
-NBK.KW,National Bank Of Kuwait,MSCI EM,secteur exclu : Financials
-1288.HK,Agricultural Bank Of China H,MSCI EM,secteur exclu : Financials
-2885.TW,Yuanta Financial Holding,MSCI EM,secteur exclu : Financials
-QNBK.QA,Qatar National Bank,MSCI EM,secteur exclu : Financials
-2628.HK,China Life Insurance Ltd H,MSCI EM,secteur exclu : Financials
-NU,Nu Holdings Class A,MSCI EM,secteur exclu : Financials
+GFNORTEO.MX,Gpo Finance Banorte,MSCI EM,secteur exclu : Financials
 EMAAR.AE,Emaar Properties,MSCI EM,secteur exclu : Real Estate
-2884.TW,E.Sun Financial Holding,MSCI EM,secteur exclu : Financials
-SBIN.NS,State Bank Of India,MSCI EM,secteur exclu : Financials
+BAP,Credicorp Ltd,MSCI EM,secteur exclu : Financials
+QNBK.QA,Qatar National Bank,MSCI EM,secteur exclu : Financials
+NBK.KW,National Bank Of Kuwait,MSCI EM,secteur exclu : Financials
+2887.TW,Ts Financial Holding,MSCI EM,secteur exclu : Financials
+NU,Nu Holdings Class A,MSCI EM,secteur exclu : Financials
+1288.HK,Agricultural Bank Of China H,MSCI EM,secteur exclu : Financials
+CPI.JO,Capitec Shs,MSCI EM,secteur exclu : Financials
+2628.HK,China Life Insurance Ltd H,MSCI EM,secteur exclu : Financials
+2885.TW,Yuanta Financial Holding,MSCI EM,secteur exclu : Financials
 ITUB4.SA,Itau Unibanco Holding Pref Sa,MSCI EM,secteur exclu : Financials
-2886.TW,Mega Financial Holding Ltd,MSCI EM,secteur exclu : Financials
 EMIRATESNBD.AE,Emirates Nbd,MSCI EM,secteur exclu : Financials
-2890.TW,Sinopac Financial Holdings,MSCI EM,secteur exclu : Financials
-ETE.AT,National Bank Of Greece,MSCI EM,secteur exclu : Financials
-2883.TW,Kgi Financial Holding,MSCI EM,secteur exclu : Financials
-SHRIRAMFIN.NS,Shriram Finance Ltd,MSCI EM,secteur exclu : Financials
-2328.HK,Picc Property And Casualty Ltd H,MSCI EM,secteur exclu : Financials
-316140.KS,Woori Financial Group Inc,MSCI EM,secteur exclu : Financials
-2892.TW,First Financial Holding Ltd,MSCI EM,secteur exclu : Financials
-BBCA.JK,Bank Central Asia,MSCI EM,secteur exclu : Financials
+2884.TW,E.Sun Financial Holding,MSCI EM,secteur exclu : Financials
+2886.TW,Mega Financial Holding Ltd,MSCI EM,secteur exclu : Financials
 032830.KS,Samsung Life Ltd,MSCI EM,secteur exclu : Financials
-2880.TW,Hua Nan Financial Holdings,MSCI EM,secteur exclu : Financials
-EUROB.AT,Eurobank Sa,MSCI EM,secteur exclu : Financials
+BBCA.JK,Bank Central Asia,MSCI EM,secteur exclu : Financials
+316140.KS,Woori Financial Group Inc,MSCI EM,secteur exclu : Financials
+ETE.AT,National Bank Of Greece,MSCI EM,secteur exclu : Financials
+2328.HK,Picc Property And Casualty Ltd H,MSCI EM,secteur exclu : Financials
+2890.TW,Sinopac Financial Holdings,MSCI EM,secteur exclu : Financials
+2883.TW,Kgi Financial Holding,MSCI EM,secteur exclu : Financials
+2892.TW,First Financial Holding Ltd,MSCI EM,secteur exclu : Financials
 2423.HK,Ke Holdings,MSCI EM,secteur exclu : Real Estate
-TPEIR.AT,Piraeus Bank,MSCI EM,secteur exclu : Financials
-PEO.WA,Bank Pekao Sa,MSCI EM,secteur exclu : Financials
-ABG.JO,Absa Group,MSCI EM,secteur exclu : Financials
-PZU.WA,Pzu Sa,MSCI EM,secteur exclu : Financials
-1109.HK,China Resources Land,MSCI EM,secteur exclu : Real Estate
+EUROB.AT,Eurobank Sa,MSCI EM,secteur exclu : Financials
 000810.KS,Samsung Fire & Marine Insurance Lt,MSCI EM,secteur exclu : Financials
+2880.TW,Hua Nan Financial Holdings,MSCI EM,secteur exclu : Financials
 1010.SR,Riyad Bank,MSCI EM,secteur exclu : Financials
+ABG.JO,Absa Group,MSCI EM,secteur exclu : Financials
+1109.HK,China Resources Land,MSCI EM,secteur exclu : Real Estate
 BBRI.JK,Bank Rakyat Indonesia (Persero),MSCI EM,secteur exclu : Financials
-PFCIBEST.CL,Grupo Cibest Pref Sa,MSCI EM,secteur exclu : Financials
-QIBK.QA,Qatar Islamic Bank,MSCI EM,secteur exclu : Financials
-SLM.JO,Sanlam Limited Ltd,MSCI EM,secteur exclu : Financials
-5880.TW,Taiwan Cooperative Financial Holdi,MSCI EM,secteur exclu : Financials
 DSY.JO,Discovery,MSCI EM,secteur exclu : Financials
+5880.TW,Taiwan Cooperative Financial Holdi,MSCI EM,secteur exclu : Financials
 2601.HK,China Pacific Insurance (Group) H,MSCI EM,secteur exclu : Financials
-CHILE.SN,Banco De Chile,MSCI EM,secteur exclu : Financials
+PFCIBEST.CL,Grupo Cibest Pref Sa,MSCI EM,secteur exclu : Financials
 1060.SR,Saudi Awwal Bank,MSCI EM,secteur exclu : Financials
+CHILE.SN,Banco De Chile,MSCI EM,secteur exclu : Financials
+BSE.NS,Bse Ltd,MSCI EM,secteur exclu : Financials
 CHOLAFIN.NS,Cholamandalam Investment And Finan,MSCI EM,secteur exclu : Financials
 1150.SR,Alinma Bank,MSCI EM,secteur exclu : Financials
 0998.HK,China Citic Bank Corp Ltd H,MSCI EM,secteur exclu : Financials
-ALPHA.AT,Alpha Bank Sa,MSCI EM,secteur exclu : Financials
-EBP.WA,Erste Bank Polska Sa,MSCI EM,secteur exclu : Financials
-SBILIFE.NS,Sbi Life Insurance Company Ltd,MSCI EM,secteur exclu : Financials
-3328.HK,Bank Of Communications Ltd H,MSCI EM,secteur exclu : Financials
-BMRI.JK,Bank Mandiri (Persero),MSCI EM,secteur exclu : Financials
-PAYTM.NS,One Communications Ltd,MSCI EM,secteur exclu : Financials
-BAJAJFINSV.NS,Bajaj Finserv Ltd,MSCI EM,secteur exclu : Financials
-ITSA4.SA,Itausa Investimentos Itau Pref Sa,MSCI EM,secteur exclu : Financials
-NED.JO,Nedbank Group Ltd,MSCI EM,secteur exclu : Financials
 B3SA3.SA,B3 Brasil Bolsa Balcao Sa,MSCI EM,secteur exclu : Financials
-BSE.NS,Bse Ltd,MSCI EM,secteur exclu : Financials
-FEDERALBNK.NS,Federal Bank Ltd,MSCI EM,secteur exclu : Financials
-BBDC4.SA,Banco Bradesco Pref,MSCI EM,secteur exclu : Financials
-JIOFIN.NS,Jio Financial Services,MSCI EM,secteur exclu : Financials
-2801.TW,Chang Hwa Commercial Bank Ltd,MSCI EM,secteur exclu : Financials
-1658.HK,Postal Savings Bank Of China Ltd H,MSCI EM,secteur exclu : Financials
-REM.JO,Remgro,MSCI EM,secteur exclu : Financials
-0688.HK,China Overseas Land Investment,MSCI EM,secteur exclu : Real Estate
-1050.SR,Banque Saudi Fransi,MSCI EM,secteur exclu : Financials
-5876.TW,Shanghai Commercial,MSCI EM,secteur exclu : Financials
+BMRI.JK,Bank Mandiri (Persero),MSCI EM,secteur exclu : Financials
+3328.HK,Bank Of Communications Ltd H,MSCI EM,secteur exclu : Financials
+ALPHA.AT,Alpha Bank Sa,MSCI EM,secteur exclu : Financials
+ITSA4.SA,Itausa Investimentos Itau Pref Sa,MSCI EM,secteur exclu : Financials
 DIB.AE,Db Islamic Bank,MSCI EM,secteur exclu : Financials
-CIBEST.CL,Grupo Cibest Sa,MSCI EM,secteur exclu : Financials
-INDUSINDBK.NS,Indusind Bank,MSCI EM,secteur exclu : Financials
-FUNO11.MX,Fibra Uno Administracion Reit,MSCI EM,secteur exclu : Real Estate
-1339.HK,The Peoples Insurance Co (Group),MSCI EM,secteur exclu : Financials
-BPAC11.SA,Bco Btg Pactual Unt Sa,MSCI EM,secteur exclu : Financials
+EBP.WA,Erste Bank Polska Sa,MSCI EM,secteur exclu : Financials
+BAJAJFINSV.NS,Bajaj Finserv Ltd,MSCI EM,secteur exclu : Financials
+BBDC4.SA,Banco Bradesco Pref,MSCI EM,secteur exclu : Financials
+FEDERALBNK.NS,Federal Bank Ltd,MSCI EM,secteur exclu : Financials
 138040.KS,Meritz Financial Group Inc,MSCI EM,secteur exclu : Financials
-AUBANK.NS,Au Small Finance Bank,MSCI EM,secteur exclu : Financials
-MBK.WA,Mbank Sa,MSCI EM,secteur exclu : Financials
-005830.KS,Db Insurance Ltd,MSCI EM,secteur exclu : Financials
+NED.JO,Nedbank Group Ltd,MSCI EM,secteur exclu : Financials
+1050.SR,Banque Saudi Fransi,MSCI EM,secteur exclu : Financials
+BPAC11.SA,Bco Btg Pactual Unt Sa,MSCI EM,secteur exclu : Financials
+JIOFIN.NS,Jio Financial Services,MSCI EM,secteur exclu : Financials
 HDFCLIFE.NS,Hdfc Life Insurance Company Ltd,MSCI EM,secteur exclu : Financials
-1080.SR,Arab National Bank,MSCI EM,secteur exclu : Financials
+5876.TW,Shanghai Commercial,MSCI EM,secteur exclu : Financials
+1658.HK,Postal Savings Bank Of China Ltd H,MSCI EM,secteur exclu : Financials
+INDUSINDBK.NS,Indusind Bank,MSCI EM,secteur exclu : Financials
+REM.JO,Remgro,MSCI EM,secteur exclu : Financials
+2801.TW,Chang Hwa Commercial Bank Ltd,MSCI EM,secteur exclu : Financials
+005830.KS,Db Insurance Ltd,MSCI EM,secteur exclu : Financials
+AUBANK.NS,Au Small Finance Bank,MSCI EM,secteur exclu : Financials
+1339.HK,The Peoples Insurance Co (Group),MSCI EM,secteur exclu : Financials
+CIBEST.CL,Grupo Cibest Sa,MSCI EM,secteur exclu : Financials
+0688.HK,China Overseas Land Investment,MSCI EM,secteur exclu : Real Estate
 DLF.NS,Dlf Ltd,MSCI EM,secteur exclu : Real Estate
+HDFCAMC.NS,Hdfc Asset Management Company Ltd,MSCI EM,secteur exclu : Financials
+FUNO11.MX,Fibra Uno Administracion Reit,MSCI EM,secteur exclu : Real Estate
+LICI.NS,Life Insurance Corporation Of Indi,MSCI EM,secteur exclu : Financials
+1080.SR,Arab National Bank,MSCI EM,secteur exclu : Financials
+MBK.WA,Mbank Sa,MSCI EM,secteur exclu : Financials
+071050.KS,Korea Investment Holdings Ltd,MSCI EM,secteur exclu : Financials
 BSANTANDER.SN,Banco Santander Chile,MSCI EM,secteur exclu : Financials
-PHOENIXLTD.NS,Phoenix Mills,MSCI EM,secteur exclu : Real Estate
 NRP.JO,Nepi Rockcastle,MSCI EM,secteur exclu : Real Estate
 BCI.SN,Banco De Credito E Inversion,MSCI EM,secteur exclu : Financials
-PFC.NS,Power Finance Corporation Ltd,MSCI EM,secteur exclu : Financials
-5871.TW,Chailease Holding Ltd,MSCI EM,secteur exclu : Financials
-FIBRAPL14.MX,Prologis Property Mexico Reit,MSCI EM,secteur exclu : Real Estate
-HDFCAMC.NS,Hdfc Asset Management Company Ltd,MSCI EM,secteur exclu : Financials
-COMI.CA,Commercial International Bank Egyp,MSCI EM,secteur exclu : Financials
-1140.SR,Bank Albilad,MSCI EM,secteur exclu : Financials
-AKBNK.IS,Akbank A,MSCI EM,secteur exclu : Financials
-ICICIGI.NS,Icici Lombard General Insurance Co,MSCI EM,secteur exclu : Financials
-1336.HK,New China Life Insurance Company L,MSCI EM,secteur exclu : Financials
-KBANK.BK,Kasikornbank Public Non-Voting Dr,MSCI EM,secteur exclu : Financials
-KTB.BK,Krung Thai Bank Public Non-Voting,MSCI EM,secteur exclu : Financials
-3908.HK,China International Capital H,MSCI EM,secteur exclu : Financials
-OUT.JO,Outsurance Group,MSCI EM,secteur exclu : Financials
-SCB.BK,Scb X Public Company Limited Non-V,MSCI EM,secteur exclu : Financials
 POLICYBZR.NS,Pb Fintech,MSCI EM,secteur exclu : Financials
-LODHA.NS,Lodha Developers Ltd,MSCI EM,secteur exclu : Real Estate
-RECLTD.NS,Rec,MSCI EM,secteur exclu : Financials
-CBQK.QA,Commercial Bank Of Qatar,MSCI EM,secteur exclu : Financials
-1209.HK,China Resources Mixc Lifestyle Ser,MSCI EM,secteur exclu : Real Estate
-MIL.WA,Bank Millennium Sa,MSCI EM,secteur exclu : Financials
-GFINBURO.MX,Grupo Financiero Inbursa Sries O,MSCI EM,secteur exclu : Financials
-071050.KS,Korea Investment Holdings Ltd,MSCI EM,secteur exclu : Financials
-BOUBYAN.KW,Boubyan Bank,MSCI EM,secteur exclu : Financials
-BAJAJHLDNG.NS,Bajaj Holdings And Investment Ltd,MSCI EM,secteur exclu : Financials
-6030.HK,Citic Securities Company H,MSCI EM,secteur exclu : Financials
-PNB.NS,Punjab National Bank,MSCI EM,secteur exclu : Financials
-0966.HK,China Taiping Insurance Hldgs Ltd,MSCI EM,secteur exclu : Financials
-MUTHOOTFIN.NS,Muthoot Finance Ltd,MSCI EM,secteur exclu : Financials
-IDFCFIRSTB.NS,Idfc First Bank Ltd,MSCI EM,secteur exclu : Financials
-CPN.BK,Central Pattana Non-Voting Dr Pcl,MSCI EM,secteur exclu : Real Estate
-8210.SR,Bupa Arabia,MSCI EM,secteur exclu : Financials
-GROWW.NS,Billionbrains Garage Ventures Ltd,MSCI EM,secteur exclu : Financials
+ICICIGI.NS,Icici Lombard General Insurance Co,MSCI EM,secteur exclu : Financials
+FIBRAPL14.MX,Prologis Property Mexico Reit,MSCI EM,secteur exclu : Real Estate
+1140.SR,Bank Albilad,MSCI EM,secteur exclu : Financials
 006800.KS,Mirae Asset Securities Co Ltd,MSCI EM,secteur exclu : Financials
-2611.HK,Guotai Haitong Securities Co Ltd H,MSCI EM,secteur exclu : Financials
-RNI.JO,Reinet Investments S.C.A.,MSCI EM,secteur exclu : Financials
-EMAARDEV.AE,Emaar Development,MSCI EM,secteur exclu : Real Estate
-SUNDARMFIN.NS,Sundaram Finance Ltd,MSCI EM,secteur exclu : Financials
-UNIONBANK.NS,Union Bank Of India Ltd,MSCI EM,secteur exclu : Financials
-PRESTIGE.NS,Prestige Estates Projects,MSCI EM,secteur exclu : Real Estate
+KBANK.BK,Kasikornbank Public Non-Voting Dr,MSCI EM,secteur exclu : Financials
+COMI.CA,Commercial International Bank Egyp,MSCI EM,secteur exclu : Financials
+KTB.BK,Krung Thai Bank Public Non-Voting,MSCI EM,secteur exclu : Financials
+1336.HK,New China Life Insurance Company L,MSCI EM,secteur exclu : Financials
+CBQK.QA,Commercial Bank Of Qatar,MSCI EM,secteur exclu : Financials
+LODHA.NS,Lodha Developers Ltd,MSCI EM,secteur exclu : Real Estate
+OUT.JO,Outsurance Group,MSCI EM,secteur exclu : Financials
+BAJAJHLDNG.NS,Bajaj Holdings And Investment Ltd,MSCI EM,secteur exclu : Financials
+AKBNK.IS,Akbank A,MSCI EM,secteur exclu : Financials
+GFINBURO.MX,Grupo Financiero Inbursa Sries O,MSCI EM,secteur exclu : Financials
+1209.HK,China Resources Mixc Lifestyle Ser,MSCI EM,secteur exclu : Real Estate
+BOUBYAN.KW,Boubyan Bank,MSCI EM,secteur exclu : Financials
+IDFCFIRSTB.NS,Idfc First Bank Ltd,MSCI EM,secteur exclu : Financials
+PNB.NS,Punjab National Bank,MSCI EM,secteur exclu : Financials
+MIL.WA,Bank Millennium Sa,MSCI EM,secteur exclu : Financials
+3908.HK,China International Capital H,MSCI EM,secteur exclu : Financials
+GROWW.NS,Billionbrains Garage Ventures Ltd,MSCI EM,secteur exclu : Financials
 XP,Xp Class A Inc,MSCI EM,secteur exclu : Financials
+8210.SR,Bupa Arabia,MSCI EM,secteur exclu : Financials
+RNI.JO,Reinet Investments S.C.A.,MSCI EM,secteur exclu : Financials
+6030.HK,Citic Securities Company H,MSCI EM,secteur exclu : Financials
+0966.HK,China Taiping Insurance Hldgs Ltd,MSCI EM,secteur exclu : Financials
+EMAARDEV.AE,Emaar Development,MSCI EM,secteur exclu : Real Estate
+CPN.BK,Central Pattana Non-Voting Dr Pcl,MSCI EM,secteur exclu : Real Estate
+2611.HK,Guotai Haitong Securities Co Ltd H,MSCI EM,secteur exclu : Financials
+323410.KS,Kakaobank,MSCI EM,secteur exclu : Financials
 QIIK.QA,Qatar International Islamic Bank,MSCI EM,secteur exclu : Financials
 024110.KS,Industrial Bank Of Korea,MSCI EM,secteur exclu : Financials
-ABCAPITAL.NS,Aditya Birla Capital,MSCI EM,secteur exclu : Financials
 4300.SR,Dar Al Arkan Real Estate Developme,MSCI EM,secteur exclu : Real Estate
-6881.HK,China Galaxy Securities Ltd H,MSCI EM,secteur exclu : Financials
-BANKBARODA.NS,Bank Of Baroda Ltd,MSCI EM,secteur exclu : Financials
-1988.HK,China Minsheng Banking H,MSCI EM,secteur exclu : Financials
-323410.KS,Kakaobank,MSCI EM,secteur exclu : Financials
-INDIANB.NS,Indian Bank,MSCI EM,secteur exclu : Financials
-8010.SR,The Cooperative Insurance,MSCI EM,secteur exclu : Financials
-MARK.QA,Masraf Al Rayan,MSCI EM,secteur exclu : Financials
-YESBANK.NS,Yes Bank,MSCI EM,secteur exclu : Financials
-OBEROIRLTY.NS,Oberoi Realty,MSCI EM,secteur exclu : Real Estate
-YKBNK.IS,Yapi Ve Kredi Bankasi A,MSCI EM,secteur exclu : Financials
-MALLPLAZA.SN,Plaza Sa,MSCI EM,secteur exclu : Real Estate
-LTF.NS,L&T Finance Ltd,MSCI EM,secteur exclu : Financials
-BBAS3.SA,Banco Do Brasil Sa,MSCI EM,secteur exclu : Financials
+MUTHOOTFIN.NS,Muthoot Finance Ltd,MSCI EM,secteur exclu : Financials
+ABCAPITAL.NS,Aditya Birla Capital,MSCI EM,secteur exclu : Financials
 005940.KS,Nh Investment & Securities,MSCI EM,secteur exclu : Financials
-6886.HK,Huatai Securities H,MSCI EM,secteur exclu : Financials
-ISCTR.IS,Turkiye Is Bankasi C,MSCI EM,secteur exclu : Financials
-BBSE3.SA,Bb Seguridade Sa,MSCI EM,secteur exclu : Financials
+BANKBARODA.NS,Bank Of Baroda,MSCI EM,secteur exclu : Financials
+MALLPLAZA.SN,Plaza Sa,MSCI EM,secteur exclu : Real Estate
+MARK.QA,Masraf Al Rayan,MSCI EM,secteur exclu : Financials
+6881.HK,China Galaxy Securities Ltd H,MSCI EM,secteur exclu : Financials
+OBEROIRLTY.NS,Oberoi Realty,MSCI EM,secteur exclu : Real Estate
+8010.SR,The Cooperative Insurance,MSCI EM,secteur exclu : Financials
+INDIANB.NS,Indian Bank,MSCI EM,secteur exclu : Financials
+BBAS3.SA,Banco Do Brasil Sa,MSCI EM,secteur exclu : Financials
+1988.HK,China Minsheng Banking H,MSCI EM,secteur exclu : Financials
 MABANEE.KW,Mabanee Company,MSCI EM,secteur exclu : Real Estate
+LTF.NS,L&T Finance Ltd,MSCI EM,secteur exclu : Financials
 BBNI.JK,Bank Negara Indonesia,MSCI EM,secteur exclu : Financials
+6886.HK,Huatai Securities H,MSCI EM,secteur exclu : Financials
+BBSE3.SA,Bb Seguridade Sa,MSCI EM,secteur exclu : Financials
 GODREJPROP.NS,Godrej Properties Ltd,MSCI EM,secteur exclu : Real Estate
+YKBNK.IS,Yapi Ve Kredi Bankasi A,MSCI EM,secteur exclu : Financials
 BBDC3.SA,Banco Bradesco,MSCI EM,secteur exclu : Financials
 1030.SR,Saudi Investment Bank,MSCI EM,secteur exclu : Financials
-ITUB3.SA,Itau Unibanco Holding Sa,MSCI EM,secteur exclu : Financials
-TTB.BK,Tmbthanachart Bank Non-Voting Dr P,MSCI EM,secteur exclu : Financials
+ISCTR.IS,Turkiye Is Bankasi C,MSCI EM,secteur exclu : Financials
 GBK.KW,Gulf Bank,MSCI EM,secteur exclu : Financials
-WARBABANK.KW,Warbabank,MSCI EM,secteur exclu : Financials
-SAHOL.IS,Haci Omer Sabanci Holding A,MSCI EM,secteur exclu : Financials
-MONET.PR,Moneta Money Bnk,MSCI EM,secteur exclu : Financials
+ITUB3.SA,Itau Unibanco Holding Sa,MSCI EM,secteur exclu : Financials
 ICICILIFE.NS,Icici Life Insurance Ltd,MSCI EM,secteur exclu : Financials
+MONET.PR,Moneta Money Bnk,MSCI EM,secteur exclu : Financials
 3618.HK,Chongqing Rural Commercial Bank Lt,MSCI EM,secteur exclu : Financials
-4100.SR,Makkah Construction And Developmen,MSCI EM,secteur exclu : Real Estate
 1776.HK,Gf Securities H,MSCI EM,secteur exclu : Financials
 DUBK.QA,Dukhan Bank,MSCI EM,secteur exclu : Financials
-1908.HK,C D International Investment Group,MSCI EM,secteur exclu : Real Estate
 CXSE3.SA,Caixa Seguridade Participacoes Sa,MSCI EM,secteur exclu : Financials
-3360.HK,Far East Horizon,MSCI EM,secteur exclu : Financials
-0960.HK,Longfor Group Holdings,MSCI EM,secteur exclu : Real Estate
-PSSA3.SA,Porto Seguro Sa,MSCI EM,secteur exclu : Financials
-TMGH.CA,Talaat Moustafa Group,MSCI EM,secteur exclu : Real Estate
+UBSG.SW,Ubs Group Ag,STOXX 600,secteur exclu : Financials
+UCG.MI,Unicredit,STOXX 600,secteur exclu : Financials
+ZURN.SW,Zurich Insurance Group Ag,STOXX 600,secteur exclu : Financials
+NWG.L,Natwest Group Plc,STOXX 600,secteur exclu : Financials
+SREN.SW,Swiss Re Ag,STOXX 600,secteur exclu : Financials
 STAN.L,Standard Chartered Plc,STOXX 600,secteur exclu : Financials
-STB.OL,Storebrand,STOXX 600,secteur exclu : Financials
+SWED-A.ST,Swedbank,STOXX 600,secteur exclu : Financials
+SLHN.SW,Swiss Life Holding Ag,STOXX 600,secteur exclu : Financials
+PRU.L,Prudential Plc,STOXX 600,secteur exclu : Financials
+SEB-A.ST,Skandinaviska Enskilda Banken,STOXX 600,secteur exclu : Financials
+PKO.WA,Powszechna Kasa Oszczednosci Bank,STOXX 600,secteur exclu : Financials
+SHB-A.ST,Svenska Handelsbanken-A Shs,STOXX 600,secteur exclu : Financials
+PST.MI,Poste Italiane,STOXX 600,secteur exclu : Financials
+SAB.MC,Banco De Sabadell,STOXX 600,secteur exclu : Financials
+SGRO.L,Segro Reit Plc,STOXX 600,secteur exclu : Real Estate
+VNA.DE,Vonovia Se,STOXX 600,secteur exclu : Real Estate
+UNI.MI,Unipol Assicurazioni Spa,STOXX 600,secteur exclu : Financials
+URW.PA,Unibail Rodamco We Stapled Units,STOXX 600,secteur exclu : Real Estate
+PEO.WA,Bank Pekao Sa,STOXX 600,secteur exclu : Financials
+TPEIR.AT,Piraeus Bank,STOXX 600,secteur exclu : Financials
+WISE.L,Wise Plc Class A,STOXX 600,secteur exclu : Financials
+PZU.WA,Pzu Sa,STOXX 600,secteur exclu : Financials
 HSX.L,Hiscox Ltd,STOXX 600,secteur exclu : Financials
+RBI.VI,Raiffeisen Bank International Ag,STOXX 600,secteur exclu : Financials
+SDLF.L,Standard Life Plc,STOXX 600,secteur exclu : Financials
+STB.OL,Storebrand,STOXX 600,secteur exclu : Financials
 PSPN.SW,Psp Swiss Property Ag,STOXX 600,secteur exclu : Real Estate
-STJ.L,St Jamess Place Plc,STOXX 600,secteur exclu : Financials
+TRYG.CO,Tryg,STOXX 600,secteur exclu : Financials
 ALSYDB.CO,Al Sydbank,STOXX 600,secteur exclu : Financials
-ICG.L,Icg Plc,STOXX 600,secteur exclu : Financials
-JYSK.CO,Jyske Bank,STOXX 600,secteur exclu : Financials
-BGEO.L,Lion Finance Group Plc,STOXX 600,secteur exclu : Financials
-RILBA.CO,Ringkjobing Landbobank,STOXX 600,secteur exclu : Financials
-EDEN.PA,Edenred,STOXX 600,secteur exclu : Financials
+STJ.L,St Jamess Place Plc,STOXX 600,secteur exclu : Financials
 AED.BR,Aedifica Nv,STOXX 600,secteur exclu : Real Estate
+ICG.L,Icg Plc,STOXX 600,secteur exclu : Financials
+EDEN.PA,Edenred,STOXX 600,secteur exclu : Financials
+JYSK.CO,Jyske Bank,STOXX 600,secteur exclu : Financials
+RILBA.CO,Ringkjobing Landbobank,STOXX 600,secteur exclu : Financials
+BGEO.L,Lion Finance Group Plc,STOXX 600,secteur exclu : Financials
 SAVE.ST,Nordnet,STOXX 600,secteur exclu : Financials
 SCR.PA,Scor,STOXX 600,secteur exclu : Financials
 BLND.L,British Land Reit,STOXX 600,secteur exclu : Real Estate
 SB1NO.OL,Sparebank Sr-Norge,STOXX 600,secteur exclu : Financials
+ABDN.L,Aberdeen Group Plc,STOXX 600,secteur exclu : Financials
 LMP.L,Londonmetric Property Reit Plc,STOXX 600,secteur exclu : Real Estate
 MRL.MC,Merlin Properties Reit,STOXX 600,secteur exclu : Real Estate
-SQN.SW,Swissquote Group Holding Sa,STOXX 600,secteur exclu : Financials
-ABDN.L,Aberdeen Group Plc,STOXX 600,secteur exclu : Financials
 SOF.BR,Sofina Sa,STOXX 600,secteur exclu : Financials
-BCVN.SW,Bc Vaud N,STOXX 600,secteur exclu : Financials
-EMG.L,Man Group Plc,STOXX 600,secteur exclu : Financials
+SQN.SW,Swissquote Group Holding Sa,STOXX 600,secteur exclu : Financials
 CAST.ST,Castellum,STOXX 600,secteur exclu : Real Estate
-BBOX.L,Tritax Big Box Reit Plc,STOXX 600,secteur exclu : Real Estate
-AZA.ST,Avanza Bank Holding,STOXX 600,secteur exclu : Financials
-WDP.BR,Warehouses De Pauw Nv,STOXX 600,secteur exclu : Real Estate
-INVP.L,Investec Plc,STOXX 600,secteur exclu : Financials
 LEG.DE,Leg Immobilien N,STOXX 600,secteur exclu : Real Estate
+WDP.BR,Warehouses De Pauw Nv,STOXX 600,secteur exclu : Real Estate
+AZA.ST,Avanza Bank Holding,STOXX 600,secteur exclu : Financials
+BBOX.L,Tritax Big Box Reit Plc,STOXX 600,secteur exclu : Real Estate
+EMG.L,Man Group Plc,STOXX 600,secteur exclu : Financials
+BCVN.SW,Bc Vaud N,STOXX 600,secteur exclu : Financials
+LUND-B.ST,Lundbergforetagen Class B,STOXX 600,secteur exclu : Financials
 IGG.L,Ig Group Holdings Plc,STOXX 600,secteur exclu : Financials
-UNI.MC,Unicaja Banco Sa,STOXX 600,secteur exclu : Financials
 AZM.MI,Azimut Holding,STOXX 600,secteur exclu : Financials
-MAP.MC,Mapfre Sa,STOXX 600,secteur exclu : Financials
 CVC.AS,Cvc Capital Partners Plc,STOXX 600,secteur exclu : Financials
 SAGA-B.ST,Sagax Class B,STOXX 600,secteur exclu : Real Estate
+INVP.L,Investec Plc,STOXX 600,secteur exclu : Financials
+UNI.MC,Unicaja Banco Sa,STOXX 600,secteur exclu : Financials
+MAP.MC,Mapfre Sa,STOXX 600,secteur exclu : Financials
+GFC.PA,Gecina Sa,STOXX 600,secteur exclu : Real Estate
+ALLN.SW,Allreal Holding Ag,STOXX 600,secteur exclu : Real Estate
 ING.WA,Ing Bank Slaski Sa,STOXX 600,secteur exclu : Financials
 KBCA.BR,Kbc Ancora Nv,STOXX 600,secteur exclu : Financials
-ALLN.SW,Allreal Holding Ag,STOXX 600,secteur exclu : Real Estate
-GFC.PA,Gecina Sa,STOXX 600,secteur exclu : Real Estate
-BGN.MI,Banca Generali,STOXX 600,secteur exclu : Financials
-BPT.L,Bridgepoint Group Plc,STOXX 600,secteur exclu : Financials
 MANTA.HE,Mandatum,STOXX 600,secteur exclu : Financials
+BPT.L,Bridgepoint Group Plc,STOXX 600,secteur exclu : Financials
 BALD-B.ST,Fastighets Balder Class B,STOXX 600,secteur exclu : Real Estate
-TBCG.L,Tbc Bank Group Plc,STOXX 600,secteur exclu : Financials
+BGN.MI,Banca Generali,STOXX 600,secteur exclu : Financials
+PHP.L,Primary Health Properties Reit Plc,STOXX 600,secteur exclu : Real Estate
 TCAP.L,Tp Icap Group Plc,STOXX 600,secteur exclu : Financials
-NEXI.MI,Nexi,STOXX 600,secteur exclu : Financials
 VZN.SW,Vz Holding Ag,STOXX 600,secteur exclu : Financials
-ALLFG.AS,Allfunds Group Plc,STOXX 600,secteur exclu : Financials
+NEXI.MI,Nexi,STOXX 600,secteur exclu : Financials
+TBCG.L,Tbc Bank Group Plc,STOXX 600,secteur exclu : Financials
 PLUS.L,Plus500,STOXX 600,secteur exclu : Financials
-VONN.SW,Vontobel Holding Ag,STOXX 600,secteur exclu : Financials
+ALLFG.AS,Allfunds Group Plc,STOXX 600,secteur exclu : Financials
 SBNOR.OL,Sparebanken Norge,STOXX 600,secteur exclu : Financials
+VONN.SW,Vontobel Holding Ag,STOXX 600,secteur exclu : Financials
 UTG.L,Unite Group Reit Plc,STOXX 600,secteur exclu : Real Estate
 MOBN.SW,Mobimo Holding Ag,STOXX 600,secteur exclu : Real Estate
-VATN.SW,Valiant Holding Ag,STOXX 600,secteur exclu : Financials
 SHC.L,Shaftesbury Capital Reit Plc,STOXX 600,secteur exclu : Real Estate
-QLT.L,Quilter Plc,STOXX 600,secteur exclu : Financials
-PHP.L,Primary Health Properties Reit Plc,STOXX 600,secteur exclu : Real Estate
+VATN.SW,Valiant Holding Ag,STOXX 600,secteur exclu : Financials
 CMBN.SW,Cembra Money Bank Ag,STOXX 600,secteur exclu : Financials
-XTB.WA,Xtb,STOXX 600,secteur exclu : Financials
-COV.PA,Covivio Sa,STOXX 600,secteur exclu : Real Estate
+QLT.L,Quilter Plc,STOXX 600,secteur exclu : Financials
 TEG.DE,Tag Immobilien Ag,STOXX 600,secteur exclu : Real Estate
-DLN.L,Derwent London Reit Plc,STOXX 600,secteur exclu : Real Estate
+COV.PA,Covivio Sa,STOXX 600,secteur exclu : Real Estate
 FTK.DE,Flatexdegiro N,STOXX 600,secteur exclu : Financials
-KESKOBU0126.HE,Kesko Subscription Rights Corp,STOXX 600,secteur exclu : Other
+DLN.L,Derwent London Reit Plc,STOXX 600,secteur exclu : Real Estate
+XTB.WA,Xtb,STOXX 600,secteur exclu : Financials
 ARE,Alexandria Real Estate Equities,S&P 500,secteur exclu : Real Estate
 AIZ,Assurant,S&P 500,secteur exclu : Financials
 BXP,"BXP, Inc.",S&P 500,secteur exclu : Real Estate
 CPT,Camden Property Trust,S&P 500,secteur exclu : Real Estate
+SCHW,Charles Schwab Corporation,S&P 500,secteur exclu : Financials
 CSGP,CoStar Group,S&P 500,secteur exclu : Real Estate
 ERIE,Erie Indemnity,S&P 500,secteur exclu : Financials
 FDS,FactSet,S&P 500,secteur exclu : Financials
@@ -537,14 +466,35 @@ DOC,Healthpeak Properties,S&P 500,secteur exclu : Real Estate
 HST,Host Hotels & Resorts,S&P 500,secteur exclu : Real Estate
 IVZ,Invesco,S&P 500,secteur exclu : Financials
 JKHY,Jack Henry & Associates,S&P 500,secteur exclu : Financials
+MAA,Mid-America Apartment Communities,S&P 500,secteur exclu : Real Estate
+NTRS,Northern Trust,S&P 500,secteur exclu : Financials
+PSA,Public Storage,S&P 500,secteur exclu : Real Estate
+REG,Regency Centers,S&P 500,secteur exclu : Real Estate
+RF,Regions Financial Corporation,S&P 500,secteur exclu : Financials
+SPGI,S&P Global,S&P 500,secteur exclu : Financials
+SBAC,SBA Communications,S&P 500,secteur exclu : Real Estate
+SPG,Simon Property Group,S&P 500,secteur exclu : Real Estate
+STT,State Street Corporation,S&P 500,secteur exclu : Financials
+TRV,Travelers Companies (The),S&P 500,secteur exclu : Financials
+TFC,Truist Financial,S&P 500,secteur exclu : Financials
+USB,U.S. Bancorp,S&P 500,secteur exclu : Financials
 UDR,"UDR, Inc.",S&P 500,secteur exclu : Real Estate
-8304.T,"Aozora Bank, Ltd.",Nikkei 225,secteur exclu : Financial Services
-8354.T,"Fukuoka Financial Group, Inc.",Nikkei 225,secteur exclu : Financial Services
-5831.T,Shizuoka Financial Group,Nikkei 225,secteur exclu : Financial Services
-8253.T,"Credit Saison Co., Ltd.",Nikkei 225,secteur exclu : Financial Services
-8804.T,"Tokyo Tatemono Co., Ltd.",Nikkei 225,secteur exclu : Real Estate
-3289.T,Tokyu Land Corp.,Nikkei 225,secteur exclu : Real Estate
-8252.T,"Marui Group Co., Ltd.",Nikkei 225,secteur exclu : Financial Services
+VTR,Ventas,S&P 500,secteur exclu : Real Estate
+VICI,Vici Properties,S&P 500,secteur exclu : Real Estate
+V,Visa Inc.,S&P 500,secteur exclu : Financials
+VMRK,Vivmark Residential,S&P 500,secteur exclu : Real Estate
+WRB,W. R. Berkley Corporation,S&P 500,secteur exclu : Financials
+WFC,Wells Fargo,S&P 500,secteur exclu : Financials
+WELL,Welltower,S&P 500,secteur exclu : Real Estate
+WY,Weyerhaeuser,S&P 500,secteur exclu : Real Estate
+8304.T,"Aozora Bank, Ltd.",Nikkei 225,secteur exclu : inconnu
+8354.T,"Fukuoka Financial Group, Inc.",Nikkei 225,secteur exclu : inconnu
+5831.T,Shizuoka Financial Group,Nikkei 225,secteur exclu : inconnu
+8253.T,"Credit Saison Co., Ltd.",Nikkei 225,secteur exclu : inconnu
+8804.T,"Tokyo Tatemono Co., Ltd.",Nikkei 225,secteur exclu : inconnu
+3289.T,Tokyu Land Corp.,Nikkei 225,secteur exclu : inconnu
+8252.T,"Marui Group Co., Ltd.",Nikkei 225,secteur exclu : inconnu
+0960.HK,Longfor Properties,HSCEI,secteur exclu : inconnu
 6098.HK,CG Services,HSCEI,secteur exclu : Real Estate
 2007.HK,Country Garden,HSCEI,secteur exclu : Real Estate
 138930.KS,BNK Financial,KOSPI 200,secteur exclu : Financial Services
@@ -558,37 +508,297 @@ UDR,"UDR, Inc.",S&P 500,secteur exclu : Real Estate
 010060.KS,OCI Holdings,KOSPI 200,secteur exclu : Financial Services
 029780.KS,Samsung Card,KOSPI 200,secteur exclu : Financial Services
 016360.KS,Samsung Securities,KOSPI 200,secteur exclu : Financial Services
+NVDA,Nvidia,MSCI World,aucune cotation Yahoo (essaye : NVDA)
+TSLA,Tesla Inc,MSCI World,aucune cotation Yahoo (essaye : TSLA)
+WMT,Walmart,MSCI World,aucune cotation Yahoo (essaye : WMT)
+PLTR,Palantir Technologies Class A,MSCI World,aucune cotation Yahoo (essaye : PLTR)
+SHEL,Shell,MSCI World,aucune cotation Yahoo (essaye : SHEL.L)
+TXN,Texas Instrument,MSCI World,aucune cotation Yahoo (essaye : TXN)
+TMO,Thermo Fisher Scientific,MSCI World,aucune cotation Yahoo (essaye : TMO)
+SIE,Siemens N Ag,MSCI World,aucune cotation Yahoo (essaye : SIE.DE)
+ORCL,Oracle,MSCI World,aucune cotation Yahoo (essaye : ORCL)
+SAP,Sap,MSCI World,aucune cotation Yahoo (essaye : SAP.DE)
+TTE,Totalenergies,MSCI World,aucune cotation Yahoo (essaye : TTE.PA)
+SHOP,Shopify Subordinate Voting Class A,MSCI World,aucune cotation Yahoo (essaye : SHOP.TO)
+PFE,Pfizer,MSCI World,aucune cotation Yahoo (essaye : PFE)
+T,At&T,MSCI World,aucune cotation Yahoo (essaye : T)
+RR.,Rolls-Royce Holdings Plc,MSCI World,aucune cotation Yahoo (essaye : RR.L)
+SU,Schneider Electric,MSCI World,aucune cotation Yahoo (essaye : SU.PA)
+STX,Seagate Technology Holdings Plc,MSCI World,aucune cotation Yahoo (essaye : STX)
+SBUX,Starbucks Corp,MSCI World,aucune cotation Yahoo (essaye : SBUX)
+PH,Parker-Hannifin,MSCI World,aucune cotation Yahoo (essaye : PH)
+SNDK,Sandisk,MSCI World,aucune cotation Yahoo (essaye : SNDK)
+SAN,Sanofi Sa,MSCI World,aucune cotation Yahoo (essaye : SAN.PA)
+UBER,Uber Technologies,MSCI World,aucune cotation Yahoo (essaye : UBER)
+SO,Southern,MSCI World,aucune cotation Yahoo (essaye : SO)
+VLO,Valero Energy Corp,MSCI World,aucune cotation Yahoo (essaye : VLO)
+REGN,Regeneron Pharmaceuticals,MSCI World,aucune cotation Yahoo (essaye : REGN)
+PWR,Quanta Services Inc,MSCI World,aucune cotation Yahoo (essaye : PWR)
+SPCX,Space Exploration Technologies Cor,MSCI World,aucune cotation Yahoo (essaye : SPCX)
+TT,Trane Technologies Plc,MSCI World,aucune cotation Yahoo (essaye : TT)
+SPOT,Spotify Technology,MSCI World,aucune cotation Yahoo (essaye : SPOT)
+WMB,Williams,MSCI World,aucune cotation Yahoo (essaye : WMB)
+NOW,Servicenow,MSCI World,aucune cotation Yahoo (essaye : NOW)
+UPS,United Parcel Service Inc Class B,MSCI World,aucune cotation Yahoo (essaye : UPS)
+RIO,Rio Tinto,MSCI World,aucune cotation Yahoo (essaye : RIO.L)
+RCL,Royal Caribbean Group,MSCI World,aucune cotation Yahoo (essaye : RCL)
+TMUS,T Mobile Us Inc,MSCI World,aucune cotation Yahoo (essaye : TMUS)
+SHW,Sherwin Williams,MSCI World,aucune cotation Yahoo (essaye : SHW)
+SNPS,Synopsys,MSCI World,aucune cotation Yahoo (essaye : SNPS)
+SU,Suncor Energy,MSCI World,aucune cotation Yahoo (essaye : SU.TO)
+TGT,Target Corp,MSCI World,aucune cotation Yahoo (essaye : TGT)
+ORLY,Oreilly Automotive Inc,MSCI World,aucune cotation Yahoo (essaye : ORLY)
+VRT,Vertiv Holdings Class A,MSCI World,aucune cotation Yahoo (essaye : VRT)
+SLB,Slb,MSCI World,aucune cotation Yahoo (essaye : SLB)
+REL,Relx Plc,MSCI World,aucune cotation Yahoo (essaye : REL.L)
+TRP,Tc Energy,MSCI World,aucune cotation Yahoo (essaye : TRP.TO)
+ROST,Ross Stores,MSCI World,aucune cotation Yahoo (essaye : ROST)
+TDG,Transdigm Group,MSCI World,aucune cotation Yahoo (essaye : TDG)
+TEL,Te Connectivity Plc,MSCI World,aucune cotation Yahoo (essaye : TEL)
+TRGP,Targa Resources,MSCI World,aucune cotation Yahoo (essaye : TRGP)
+WES,Wesfarmers,MSCI World,aucune cotation Yahoo (essaye : WES.AX)
+NUE,Nucor,MSCI World,aucune cotation Yahoo (essaye : NUE)
+SRE,Sempra,MSCI World,aucune cotation Yahoo (essaye : SRE)
+OKE,Oneok,MSCI World,aucune cotation Yahoo (essaye : OKE)
+XEL,Xcel Energy Inc,MSCI World,aucune cotation Yahoo (essaye : XEL)
+RSG,Republic Services,MSCI World,aucune cotation Yahoo (essaye : RSG)
+WAB,Westinghouse Air Brake Technologie,MSCI World,aucune cotation Yahoo (essaye : WAB)
+ROP,Roper Technologies,MSCI World,aucune cotation Yahoo (essaye : ROP)
+VYLR,Vylor,MSCI World,aucune cotation Yahoo (essaye : VYLR)
+TEVA,Teva Pharmaceutical Industries,MSCI World,aucune cotation Yahoo (essaye : TEVA)
+TSCO,Tesco Plc,MSCI World,aucune cotation Yahoo (essaye : TSCO.L)
+SSE,Sse Plc,MSCI World,aucune cotation Yahoo (essaye : SSE.L)
+YUM,Yum Brands,MSCI World,aucune cotation Yahoo (essaye : YUM)
+WCN,Waste Connections,MSCI World,aucune cotation Yahoo (essaye : WCN)
+UCB,Ucb Sa,MSCI World,aucune cotation Yahoo (essaye : UCB.BR)
+SDZ,Sandoz Group Ag,MSCI World,aucune cotation Yahoo (essaye : SDZ.SW)
+TTWO,Take Two Interactive Software,MSCI World,aucune cotation Yahoo (essaye : TTWO)
+TER,Teradyne,MSCI World,aucune cotation Yahoo (essaye : TER)
+WDS,Woodside Energy Group Ltd,MSCI World,aucune cotation Yahoo (essaye : WDS.AX)
+SYY,Sysco,MSCI World,aucune cotation Yahoo (essaye : SYY)
+VEEV,Veeva Systems Class A,MSCI World,aucune cotation Yahoo (essaye : VEEV)
+OKTA,Okta Class A,MSCI World,aucune cotation Yahoo (essaye : OKTA)
+RIO,Rio Tinto,MSCI World,aucune cotation Yahoo (essaye : RIO.AX)
+WDAY,Workday Class A,MSCI World,aucune cotation Yahoo (essaye : WDAY)
+PAYX,Paychex,MSCI World,aucune cotation Yahoo (essaye : PAYX)
+P,Everpure Inc Class A,MSCI World,aucune cotation Yahoo (essaye : P)
+VMC,Vulcan Materials,MSCI World,aucune cotation Yahoo (essaye : VMC)
+SGO,Compagnie De Saint Gobain Sa,MSCI World,aucune cotation Yahoo (essaye : SGO.PA)
+ZTS,Zoetis Inc Class A,MSCI World,aucune cotation Yahoo (essaye : ZTS)
+STLD,Steel Dynamics Inc,MSCI World,aucune cotation Yahoo (essaye : STLD)
+SUNB,Sunbelt Rentals Holdings Inc,MSCI World,aucune cotation Yahoo (essaye : SUNB)
+RMD,Resmed,MSCI World,aucune cotation Yahoo (essaye : RMD)
+TDY,Teledyne Technologies,MSCI World,aucune cotation Yahoo (essaye : TDY)
+NTR,Nutrien Ltd,MSCI World,aucune cotation Yahoo (essaye : NTR.TO)
+NTAP,Netapp Inc,MSCI World,aucune cotation Yahoo (essaye : NTAP)
+PRY,Prysmian,MSCI World,aucune cotation Yahoo (essaye : PRY.MI)
+RBLX,Roblox Class A,MSCI World,aucune cotation Yahoo (essaye : RBLX)
+WOW,Woolworths Group,MSCI World,aucune cotation Yahoo (essaye : WOW.AX)
+PCG,Pg&E Corp,MSCI World,aucune cotation Yahoo (essaye : PCG)
+RKLB,Rocket Lab Corp,MSCI World,aucune cotation Yahoo (essaye : RKLB)
+ORA,Orange Sa,MSCI World,aucune cotation Yahoo (essaye : ORA.PA)
+ZS,Zscaler,MSCI World,aucune cotation Yahoo (essaye : ZS)
+OTIS,Otis Worldwide,MSCI World,aucune cotation Yahoo (essaye : OTIS)
+TCL,Transurban Group Stapled Units,MSCI World,aucune cotation Yahoo (essaye : TCL.AX)
+TWLO,Twilio Class A,MSCI World,aucune cotation Yahoo (essaye : TWLO)
+ULTA,Ulta Beauty Inc,MSCI World,aucune cotation Yahoo (essaye : ULTA)
+ON,On Semiconductor Corp,MSCI World,aucune cotation Yahoo (essaye : ON)
+VLTO,Veralto,MSCI World,aucune cotation Yahoo (essaye : VLTO)
+OMC,Omnicom Group Inc,MSCI World,aucune cotation Yahoo (essaye : OMC)
+SE,Sea Ads Representing Ltd Class A,MSCI World,aucune cotation Yahoo (essaye : SE)
+STMPA,Stmicroelectronics,MSCI World,aucune cotation Yahoo (essaye : STMPA.PA)
+VRSK,Verisk Analytics,MSCI World,aucune cotation Yahoo (essaye : VRSK)
+VRSN,Verisign,MSCI World,aucune cotation Yahoo (essaye : VRSN)
+TPR,Tapestry,MSCI World,aucune cotation Yahoo (essaye : TPR)
+VWS,Vestas Wind Systems,MSCI World,aucune cotation Yahoo (essaye : VWS.CO)
+PUB,Publicis Groupe,MSCI World,aucune cotation Yahoo (essaye : PUB.PA)
+VOD,Vodafone Group Plc,MSCI World,aucune cotation Yahoo (essaye : VOD.L)
+VIE,Veolia Environ. Sa,MSCI World,aucune cotation Yahoo (essaye : VIE.PA)
+TECK.B,Teck Resources Subordinate Voting,MSCI World,aucune cotation Yahoo (essaye : TECK-B.TO)
+PPL,Ppl Corp,MSCI World,aucune cotation Yahoo (essaye : PPL)
+Z74,Singapore Telecommunications Ltd,MSCI World,aucune cotation Yahoo (essaye : Z74.SI)
+UTHR,United Therapeutics,MSCI World,aucune cotation Yahoo (essaye : UTHR)
+PTC,Ptc,MSCI World,aucune cotation Yahoo (essaye : PTC)
+STE,Steris,MSCI World,aucune cotation Yahoo (essaye : STE)
+STZ,Constellation Brands Class A,MSCI World,aucune cotation Yahoo (essaye : STZ)
+QSR,Restaurants Brands International,MSCI World,aucune cotation Yahoo (essaye : QSR.TO)
+WSM,Williams Sonoma,MSCI World,aucune cotation Yahoo (essaye : WSM)
+XPO,Xpo,MSCI World,aucune cotation Yahoo (essaye : XPO)
+TEAM,Atlassian Corp Class A,MSCI World,aucune cotation Yahoo (essaye : TEAM)
+SN,Sharkninja,MSCI World,aucune cotation Yahoo (essaye : SN)
+PKG,Packaging Corp Of America,MSCI World,aucune cotation Yahoo (essaye : PKG)
+NRG,Nrg Energy Inc,MSCI World,aucune cotation Yahoo (essaye : NRG)
+NSIS B,Novozymes B,MSCI World,aucune cotation Yahoo (essaye : NSIS-B.CO)
+ZM,Zoom Communications Class A,MSCI World,aucune cotation Yahoo (essaye : ZM)
+ZBH,Zimmer Biomet Holdings,MSCI World,aucune cotation Yahoo (essaye : ZBH)
+SW,Smurfit Westrock Plc,MSCI World,aucune cotation Yahoo (essaye : SW)
+UMG,Universal Music Group,MSCI World,aucune cotation Yahoo (essaye : UMG.AS)
+SAAB B,Saab Class B,MSCI World,aucune cotation Yahoo (essaye : SAAB-B.ST)
+SWKS,Skyworks Solutions,MSCI World,aucune cotation Yahoo (essaye : SWKS)
+TSN,Tyson Foods Inc Class A,MSCI World,aucune cotation Yahoo (essaye : TSN)
+TSCO,Tractor Supply,MSCI World,aucune cotation Yahoo (essaye : TSCO)
+SGSN,Sgs Sa,MSCI World,aucune cotation Yahoo (essaye : SGSN.SW)
+SNA,Snap On Inc,MSCI World,aucune cotation Yahoo (essaye : SNA)
+SCMN,Swisscom Ag,MSCI World,aucune cotation Yahoo (essaye : SCMN.SW)
+TRI,Thomson Reuters Corp,MSCI World,aucune cotation Yahoo (essaye : TRI.TO)
+TOU,Tourmaline Oil Corp,MSCI World,aucune cotation Yahoo (essaye : TOU.TO)
+SSNC,Ss And C Technologies Holdings,MSCI World,aucune cotation Yahoo (essaye : SSNC)
+SHL,Siemens Healthineers Ag,MSCI World,aucune cotation Yahoo (essaye : SHL.DE)
+RBA,Rb Global,MSCI World,aucune cotation Yahoo (essaye : RBA.TO)
+SOON,Sonova Holding Ag,MSCI World,aucune cotation Yahoo (essaye : SOON.SW)
+TSEM,Tower Semiconductor,MSCI World,aucune cotation Yahoo (essaye : TSEM.TA)
+TPL,Texas Pacific Land,MSCI World,aucune cotation Yahoo (essaye : TPL)
+TRU,Transunion,MSCI World,aucune cotation Yahoo (essaye : TRU)
+RI,Pernod Ricard Sa,MSCI World,aucune cotation Yahoo (essaye : RI.PA)
+TEF,Telefonica Sa,MSCI World,aucune cotation Yahoo (essaye : TEF.MC)
+WCP,Whitecap Resources Inc,MSCI World,aucune cotation Yahoo (essaye : WCP.TO)
+NTGY,Naturgy Energy Group Sa,MSCI World,aucune cotation Yahoo (essaye : NTGY.MC)
+VACN,Vat Group Ag,MSCI World,aucune cotation Yahoo (essaye : VACN.SW)
+STMN,Straumann Holding Ag,MSCI World,aucune cotation Yahoo (essaye : STMN.SW)
+RCI.B,Rogers Communications Non-Voting I,MSCI World,aucune cotation Yahoo (essaye : RCI-B.TO)
+SMCI,Super Micro Computer Inc,MSCI World,aucune cotation Yahoo (essaye : SMCI)
+VOW3,Volkswagen Non-Voting Pref Ag,MSCI World,aucune cotation Yahoo (essaye : VOW3.DE)
+SY1,Symrise Ag,MSCI World,aucune cotation Yahoo (essaye : SY1.DE)
+SGE,The Sage Group,MSCI World,aucune cotation Yahoo (essaye : SGE.L)
 TLS,Telstra Group,MSCI World,aucune cotation Yahoo (essaye : TLS.AX)
+SCHP,Schindler Holding Par Ag,MSCI World,aucune cotation Yahoo (essaye : SCHP.SW)
+SMIN,Smiths Group Plc,MSCI World,aucune cotation Yahoo (essaye : SMIN.L)
+S63,Singapore Technologies Engineering,MSCI World,aucune cotation Yahoo (essaye : S63.SI)
+WN,George Weston,MSCI World,aucune cotation Yahoo (essaye : WN.TO)
+SRG,Snam,MSCI World,aucune cotation Yahoo (essaye : SRG.MI)
+SVT,Severn Trent Plc,MSCI World,aucune cotation Yahoo (essaye : SVT.L)
+SN.,Smith And Nephew Plc,MSCI World,aucune cotation Yahoo (essaye : SN.L)
+ROL,Rollins Inc,MSCI World,aucune cotation Yahoo (essaye : ROL)
+RYA,Ryanair Holdings Plc,MSCI World,aucune cotation Yahoo (essaye : RYA.IR)
+TELIA,Telia Company,MSCI World,aucune cotation Yahoo (essaye : TELIA.ST)
+ORSTED,Orsted A/S,MSCI World,aucune cotation Yahoo (essaye : ORSTED.CO)
+QIA,Qiagen,MSCI World,aucune cotation Yahoo (essaye : QIA.DE)
+PSON,Pearson Plc,MSCI World,aucune cotation Yahoo (essaye : PSON.L)
+TIH,Toromont Industries Ltd,MSCI World,aucune cotation Yahoo (essaye : TIH.TO)
+TEL2 B,Tele2 B,MSCI World,aucune cotation Yahoo (essaye : TEL2-B.ST)
+ORNBV,Orion Class B,MSCI World,aucune cotation Yahoo (essaye : ORNBV.HE)
+OMV,Omv,MSCI World,aucune cotation Yahoo (essaye : OMV.VI)
+TLC,The Lottery Corporation Ltd,MSCI World,aucune cotation Yahoo (essaye : TLC.AX)
+NVMI,Nova,MSCI World,aucune cotation Yahoo (essaye : NVMI.TA)
+TREL B,Trelleborg B,MSCI World,aucune cotation Yahoo (essaye : TREL-B.ST)
+STN,Stantec,MSCI World,aucune cotation Yahoo (essaye : STN.TO)
+NWSA,News Class A,MSCI World,aucune cotation Yahoo (essaye : NWSA)
+SKA B,Skanska B,MSCI World,aucune cotation Yahoo (essaye : SKA-B.ST)
+WTC,Wisetech Global,MSCI World,aucune cotation Yahoo (essaye : WTC.AX)
+SKF B,Skf B,MSCI World,aucune cotation Yahoo (essaye : SKF-B.ST)
+UAL,United Airlines Holdings,MSCI World,aucune cotation Yahoo (essaye : UAL)
+TEL,Telenor,MSCI World,aucune cotation Yahoo (essaye : TEL.OL)
+SIG,Sigma Healthcare,MSCI World,aucune cotation Yahoo (essaye : SIG.AX)
+RXL,Rexel Sa,MSCI World,aucune cotation Yahoo (essaye : RXL.PA)
+YAR,Yara International,MSCI World,aucune cotation Yahoo (essaye : YAR.OL)
+PME,Pro Medicus,MSCI World,aucune cotation Yahoo (essaye : PME.AX)
+TFII,Tfi International,MSCI World,aucune cotation Yahoo (essaye : TFII.TO)
+SRT3,Sartorius Pref Ag,MSCI World,aucune cotation Yahoo (essaye : SRT3.DE)
+SYENS,Syensqo Nv,MSCI World,aucune cotation Yahoo (essaye : SYENS.BR)
+SGH,Sgh,MSCI World,aucune cotation Yahoo (essaye : SGH.AX)
+ORK,Orkla,MSCI World,aucune cotation Yahoo (essaye : ORK.OL)
+STLAM,Stellantis,MSCI World,aucune cotation Yahoo (essaye : STLAM.MI)
+REA,Rea Group Ltd,MSCI World,aucune cotation Yahoo (essaye : REA.AX)
+SW,Sodexo Sa,MSCI World,aucune cotation Yahoo (essaye : SW.PA)
+SBRY,Sainsbury(J) Plc,MSCI World,aucune cotation Yahoo (essaye : SBRY.L)
+UHR,The Swatch Group Ag,MSCI World,aucune cotation Yahoo (essaye : UHR.SW)
+SAP,Saputo,MSCI World,aucune cotation Yahoo (essaye : SAP.TO)
+VER,Verbund Ag,MSCI World,aucune cotation Yahoo (essaye : VER.VI)
+SCA B,Svenska Cellulosa B,MSCI World,aucune cotation Yahoo (essaye : SCA-B.ST)
+SPX,Spirax Group Plc,MSCI World,aucune cotation Yahoo (essaye : SPX.L)
+SCHN,Schindler Holding Ag,MSCI World,aucune cotation Yahoo (essaye : SCHN.SW)
+RNO,Renault Sa,MSCI World,aucune cotation Yahoo (essaye : RNO.PA)
+TUB,Financiere De Tubize Sa,MSCI World,aucune cotation Yahoo (essaye : TUB.BR)
+P911,Dr Ing Hc F Porsche Prf Ag,MSCI World,aucune cotation Yahoo (essaye : P911.DE)
+STERV,Stora Enso Class R,MSCI World,aucune cotation Yahoo (essaye : STERV.HE)
+NPN,Naspers Limited Class N,MSCI EM,aucune cotation Yahoo (essaye : NPN.JO)
+TCS,Tata Consultancy Services Ltd,MSCI EM,aucune cotation Yahoo (essaye : TCS.NS)
 ETISALAT,Emirates Telecommunications Group,MSCI EM,"aucune cotation Yahoo (essaye : ETISALAT.AD, ETISALAT.AE)"
+VALE3,Cia Vale Do Rio Doce Sh,MSCI EM,aucune cotation Yahoo (essaye : VALE3.SA)
+TITAN,Titan Company Ltd,MSCI EM,aucune cotation Yahoo (essaye : TITAN.NS)
+SCCO,Southern Copper Corp,MSCI EM,aucune cotation Yahoo (essaye : SCCO)
+ULTRACEMCO,Ultratech Cement Ltd,MSCI EM,aucune cotation Yahoo (essaye : ULTRACEMCO.NS)
+TATASTEEL,Tata Steel Ltd,MSCI EM,aucune cotation Yahoo (essaye : TATASTEEL.NS)
 ICT,International Container Terminal S,MSCI EM,aucune cotation Yahoo (essaye : ICT.PS)
+PTT.R,Ptt Non-Voting Dr,MSCI EM,aucune cotation Yahoo (essaye : PTT.BK)
+TVSMOTOR,Tvs Motor Company,MSCI EM,aucune cotation Yahoo (essaye : TVSMOTOR.NS)
+TECHM,Tech Mahindra,MSCI EM,aucune cotation Yahoo (essaye : TECHM.NS)
+TRENT,Trent Ltd,MSCI EM,aucune cotation Yahoo (essaye : TRENT.NS)
+SHP,Shoprite Holdings Ltd,MSCI EM,aucune cotation Yahoo (essaye : SHP.JO)
+TMCV,Tata Motors Ltd,MSCI EM,aucune cotation Yahoo (essaye : TMCV.NS)
+SOL,Sasol,MSCI EM,aucune cotation Yahoo (essaye : SOL.JO)
+PERSISTENT,Persistent Systems Ltd,MSCI EM,aucune cotation Yahoo (essaye : PERSISTENT.NS)
+TORNTPHARM,Torrent Pharmaceuticals Ltd,MSCI EM,aucune cotation Yahoo (essaye : TORNTPHARM.NS)
 TENAGA,Tenaga Nasional,MSCI EM,aucune cotation Yahoo (essaye : TENAGA.KL)
-PMETAL,Press Metal Aluminium Holdings,MSCI EM,aucune cotation Yahoo (essaye : PMETAL.KL)
+WEGE3,Weg,MSCI EM,aucune cotation Yahoo (essaye : WEGE3.SA)
+SQM.B,Sociedad Quimica Y Minera De Chile,MSCI EM,aucune cotation Yahoo (essaye : SQM-B.SN)
+VOD,Vodacom Group Ltd,MSCI EM,aucune cotation Yahoo (essaye : VOD.JO)
+PE&OLES*,Indust Penoles,MSCI EM,aucune cotation Yahoo (essaye : PE&OLES.MX)
+TATACONSUM,Tata Consumer Products Ltd,MSCI EM,aucune cotation Yahoo (essaye : TATACONSUM.NS)
+YMM,Full Truck Alliance Adr Class A,MSCI EM,aucune cotation Yahoo (essaye : YMM)
+TUPRS.E,Turkiye Petrol Rafinerileri A,MSCI EM,aucune cotation Yahoo (essaye : TUPRS.IS)
+SSW,Sibanye Stillwater,MSCI EM,aucune cotation Yahoo (essaye : SSW.JO)
 ADNOCGAS,Adnoc Gas Plc,MSCI EM,"aucune cotation Yahoo (essaye : ADNOCGAS.AD, ADNOCGAS.AE)"
+SBSP3,Companhia De Saneamento Basico De,MSCI EM,aucune cotation Yahoo (essaye : SBSP3.SA)
+PMETAL,Press Metal Aluminium Holdings,MSCI EM,aucune cotation Yahoo (essaye : PMETAL.KL)
+TMPV,Tata Motors Passenger Vehicles Ltd,MSCI EM,aucune cotation Yahoo (essaye : TMPV.NS)
+TME,Tencent Music Entertainment Group,MSCI EM,aucune cotation Yahoo (essaye : TME)
+TATAPOWER,Tata Power Ltd,MSCI EM,aucune cotation Yahoo (essaye : TATAPOWER.NS)
+TLKM,Telekomunikasi Indonesia,MSCI EM,aucune cotation Yahoo (essaye : TLKM.JK)
 GAMUDA,Gamuda,MSCI EM,aucune cotation Yahoo (essaye : GAMUDA.KL)
+SOLARINDS,Solar Industries India,MSCI EM,aucune cotation Yahoo (essaye : SOLARINDS.NS)
+SCC.R,Siam Cement Non-Voting Dr Pcl,MSCI EM,aucune cotation Yahoo (essaye : SCC.BK)
+POWERINDIA,Hitachi Energy India Ltd,MSCI EM,aucune cotation Yahoo (essaye : POWERINDIA.NS)
+NYKAA,Fsn E-Commerce Ventures,MSCI EM,aucune cotation Yahoo (essaye : NYKAA.NS)
+POLYCAB,Polycab India,MSCI EM,aucune cotation Yahoo (essaye : POLYCAB.NS)
 ADNOCDRILL,Adnoc Drilling Company,MSCI EM,"aucune cotation Yahoo (essaye : ADNOCDRILL.AD, ADNOCDRILL.AE)"
-ADNOCDIST,Abu Dhabi National Oil Company For,MSCI EM,"aucune cotation Yahoo (essaye : ADNOCDIST.AD, ADNOCDIST.AE)"
 ADNOCLS,Adnoc Logistics & Services Plc,MSCI EM,"aucune cotation Yahoo (essaye : ADNOCLS.AD, ADNOCLS.AE)"
+TRUE.R,True Corporation Non-Voting Dr,MSCI EM,aucune cotation Yahoo (essaye : TRUE.BK)
+SRF,Srf Ltd,MSCI EM,aucune cotation Yahoo (essaye : SRF.NS)
+SIGMAFA,Alfa A,MSCI EM,aucune cotation Yahoo (essaye : SIGMAFA.MX)
+PGE,Pge Polska Grupa Energetyczna Sa,MSCI EM,aucune cotation Yahoo (essaye : PGE.WA)
+ZAIN,Mobile Tel,MSCI EM,aucune cotation Yahoo (essaye : ZAIN.KW)
+OMAB,Grupo Aeroportuario Del Centro Nor,MSCI EM,aucune cotation Yahoo (essaye : OMAB.MX)
+THYAO.E,Turk Hava Yollari Ao A,MSCI EM,aucune cotation Yahoo (essaye : THYAO.IS)
+ADNOCDIST,Abu Dhabi National Oil Company For,MSCI EM,"aucune cotation Yahoo (essaye : ADNOCDIST.AD, ADNOCDIST.AE)"
 PETGAS,Petronas Gas,MSCI EM,aucune cotation Yahoo (essaye : PETGAS.KL)
 IHH,Ihh Healthcare,MSCI EM,aucune cotation Yahoo (essaye : IHH.KL)
+SALIK,Salik Company P.J.S.C,MSCI EM,"aucune cotation Yahoo (essaye : SALIK.AE, SALIK.DU)"
 SDG,Sd Guthrie,MSCI EM,aucune cotation Yahoo (essaye : SDG.KL)
+SIEMENS,Siemens Ltd,MSCI EM,aucune cotation Yahoo (essaye : SIEMENS.NS)
+UPL,Upl,MSCI EM,aucune cotation Yahoo (essaye : UPL.NS)
+VBBR3,Vibra Energia Sa,MSCI EM,aucune cotation Yahoo (essaye : VBBR3.SA)
+TIINDIA,Tube Investments Of India Ltd,MSCI EM,aucune cotation Yahoo (essaye : TIINDIA.NS)
+PETRONET,Petronet Lng,MSCI EM,aucune cotation Yahoo (essaye : PETRONET.NS)
 YTLPOWR,Ytl Power International,MSCI EM,aucune cotation Yahoo (essaye : YTLPOWR.KL)
-PCHEM,Petronas Chemicals Group,MSCI EM,aucune cotation Yahoo (essaye : PCHEM.KL)
+SUZB3,Suzano Sa,MSCI EM,aucune cotation Yahoo (essaye : SUZB3.SA)
+ZYDUSLIFE,Zydus Lifesciences Ltd,MSCI EM,aucune cotation Yahoo (essaye : ZYDUSLIFE.NS)
+SHREECEM,Shree Cement Ltd,MSCI EM,aucune cotation Yahoo (essaye : SHREECEM.NS)
 SWB,Sunway Bhd,MSCI EM,aucune cotation Yahoo (essaye : SWB.KL)
 KLK,Kuala Lumpur Kepong,MSCI EM,aucune cotation Yahoo (essaye : KLK.KL)
 MAXIS,Maxis,MSCI EM,aucune cotation Yahoo (essaye : MAXIS.KL)
-IOICORP,Ioi Corporation,MSCI EM,aucune cotation Yahoo (essaye : IOICORP.KL)
 MISC,Misc,MSCI EM,aucune cotation Yahoo (essaye : MISC.KL)
+OFSS,Oracle Financial Services Software,MSCI EM,aucune cotation Yahoo (essaye : OFSS.NS)
+SUPREMEIND,Supreme Industries Ltd,MSCI EM,aucune cotation Yahoo (essaye : SUPREMEIND.NS)
+TATACOMM,Tata Communications Ltd,MSCI EM,aucune cotation Yahoo (essaye : TATACOMM.NS)
+TAL,Tal Education Group Adr Reptg,MSCI EM,aucune cotation Yahoo (essaye : TAL)
+RENT3,Localiza Rent A Car,MSCI EM,aucune cotation Yahoo (essaye : RENT3.SA)
+PCHEM,Petronas Chemicals Group,MSCI EM,aucune cotation Yahoo (essaye : PCHEM.KL)
+VIVT3,Telefonica Brasil Sa,MSCI EM,aucune cotation Yahoo (essaye : VIVT3.SA)
+SM,Sm Investments,MSCI EM,aucune cotation Yahoo (essaye : SM.PS)
+TCELL.E,Turkcell Iletisim Hizmetleri A,MSCI EM,aucune cotation Yahoo (essaye : TCELL.IS)
+ZAB,Zabka Group Societe Anonyme Sa,MSCI EM,aucune cotation Yahoo (essaye : ZAB.WA)
+IOICORP,Ioi Corporation,MSCI EM,aucune cotation Yahoo (essaye : IOICORP.KL)
+TORNTPOWER,Torrent Power Ltd,MSCI EM,aucune cotation Yahoo (essaye : TORNTPOWER.NS)
 AC,Ayala Corp,MSCI EM,aucune cotation Yahoo (essaye : AC.PS)
 TM,Telekom Malaysia,MSCI EM,aucune cotation Yahoo (essaye : TM.KL)
-SM,Sm Investments,MSCI EM,aucune cotation Yahoo (essaye : SM.PS)
 CDB,Celcomdigi,MSCI EM,aucune cotation Yahoo (essaye : CDB.KL)
-TEL,Pldt Inc,MSCI EM,aucune cotation Yahoo (essaye : TEL.PS)
-MER,Manila Electric,MSCI EM,aucune cotation Yahoo (essaye : MER.PS)
-SHEL.L,Shell,MSCI World,doublon de SHELL.AS (univers du fonds)
+TIMS3,Tim,MSCI EM,aucune cotation Yahoo (essaye : TIMS3.SA)
 ULVR.L,Unilever Plc,MSCI World,doublon de UNA.AS (univers du fonds)
-REL.L,Relx Plc,MSCI World,doublon de REN.AS (univers du fonds)
 HEIO.AS,Heineken Holding Nv,MSCI World,doublon de HEIA.AS (univers du fonds)
-STLAM.MI,Stellantis,MSCI World,doublon de STLAP.PA (univers du fonds)
+REL.L,Relx Plc,STOXX 600,doublon de REN.AS (univers du fonds)
 STMMI.MI,Stmicroelectronics,STOXX 600,doublon de STMPA.PA (univers du fonds)
 IAG.L,International Airlines Group,STOXX 600,doublon de IAG.MC (univers du fonds)
+STLAM.MI,Stellantis,STOXX 600,doublon de STLAP.PA (univers du fonds)
 MTLN.AT,Metlen Energy & Metals Plc,STOXX 600,doublon de MTLN.L (univers du fonds)
+-.PA,Pernod Ricard Coupon,STOXX 600,aucune cotation Yahoo
