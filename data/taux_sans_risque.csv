@@ -1,5 +1,5 @@
 devise,taux,source,date
-AED,0.048829998970031735,Yahoo ^TNX (devise arrimee au dollar),2026-12-12
+AED,0.04866999626159668,Yahoo ^TNX (devise arrimee au dollar),2026-12-15
 AUD,0.04993,"OCDE, taux long",2026-11
 BRL,0.0929,"OCDE, taux long",2026-11
 CAD,0.03723,"OCDE, taux long",2026-11
@@ -12,14 +12,14 @@ DKK,0.03093,"BCE, taux long UE",2026-11
 EGP,0.22,saisi a la main (config.py),2026-11-14
 EUR,0.032006675018,"BCE, courbe AAA zone euro 10 ans",2026-12-10
 GBP,0.051974,"OCDE, taux long",2026-11
-HKD,0.048829998970031735,Yahoo ^TNX (devise arrimee au dollar),2026-12-12
+HKD,0.04866999626159668,Yahoo ^TNX (devise arrimee au dollar),2026-12-15
 HUF,0.054400000000000004,"BCE, taux long UE",2026-11
 IDR,0.068,saisi a la main (config.py),2026-11-14
 ILS,0.042300000000000004,"OCDE, taux long",2026-11
 INR,0.0728,"OCDE, taux long",2026-11
 JPY,0.0264,"OCDE, taux long",2026-11
 KRW,0.03902,"OCDE, taux long",2026-11
-KWD,0.048829998970031735,Yahoo ^TNX (devise arrimee au dollar),2026-12-12
+KWD,0.04866999626159668,Yahoo ^TNX (devise arrimee au dollar),2026-12-15
 MXN,0.0928,"OCDE, taux long",2026-11
 MYR,0.037,saisi a la main (config.py),2026-11-14
 NOK,0.041704,"OCDE, taux long",2026-11
@@ -27,12 +27,12 @@ NZD,0.0478,"OCDE, taux long",2026-11
 PEN,0.063,saisi a la main (config.py),2026-11-14
 PHP,0.062,saisi a la main (config.py),2026-11-14
 PLN,0.061799999999999994,"BCE, taux long UE",2026-11
-QAR,0.048829998970031735,Yahoo ^TNX (devise arrimee au dollar),2026-12-12
-SAR,0.048829998970031735,Yahoo ^TNX (devise arrimee au dollar),2026-12-12
+QAR,0.04866999626159668,Yahoo ^TNX (devise arrimee au dollar),2026-12-15
+SAR,0.04866999626159668,Yahoo ^TNX (devise arrimee au dollar),2026-12-15
 SEK,0.030299999999999997,"BCE, taux long UE",2026-11
 SGD,0.028,saisi a la main (config.py),2026-11-14
 THB,0.024,saisi a la main (config.py),2026-11-14
 TRY,0.28,saisi a la main (config.py),2026-11-14
 TWD,0.016,saisi a la main (config.py),2026-11-14
-USD,0.048829998970031735,Yahoo ^TNX,2026-12-12
+USD,0.04866999626159668,Yahoo ^TNX,2026-12-15
 ZAR,0.0876,"OCDE, taux long",2026-11
