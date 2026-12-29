@@ -17,12 +17,12 @@
  "univers": {
   "monde": {
    "nb_titres": 1744,
-   "nb_classes": 581,
+   "nb_classes": 589,
    "par_region": false
   },
   "europe": {
    "nb_titres": 473,
-   "nb_classes": 168,
+   "nb_classes": 169,
    "par_region": false
   },
   "stocktrak": {
@@ -37,7 +37,7 @@
   },
   "monde-regions": {
    "nb_titres": 1744,
-   "nb_classes": 599,
+   "nb_classes": 606,
    "par_region": true
   }
  },
