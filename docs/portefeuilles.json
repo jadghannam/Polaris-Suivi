@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "contraintes": {
   "europe": "Region Europe uniquement",
   "stocktrak": "Disponible et verifie dans StockTrak"
@@ -22,7 +22,7 @@
   },
   "europe": {
    "nb_titres": 473,
-   "nb_classes": 169,
+   "nb_classes": 168,
    "par_region": false
   },
   "stocktrak": {
@@ -42,7 +42,7 @@
   }
  },
  "allocation_acwi": {
-  "date_fichier": "2026-12-29",
+  "date_fichier": "2026-12-30",
   "part_hors_financieres": 0.8162372320319519,
   "region": {
    "Amerique du Nord": 0.7072122962774474,
