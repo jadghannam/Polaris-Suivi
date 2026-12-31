@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "contraintes": {
   "europe": "Region Europe uniquement",
   "stocktrak": "Disponible et verifie dans StockTrak"
@@ -17,12 +17,12 @@
  "univers": {
   "monde": {
    "nb_titres": 1744,
-   "nb_classes": 589,
+   "nb_classes": 569,
    "par_region": false
   },
   "europe": {
    "nb_titres": 473,
-   "nb_classes": 168,
+   "nb_classes": 170,
    "par_region": false
   },
   "stocktrak": {
@@ -37,12 +37,12 @@
   },
   "monde-regions": {
    "nb_titres": 1744,
-   "nb_classes": 606,
+   "nb_classes": 585,
    "par_region": true
   }
  },
  "allocation_acwi": {
-  "date_fichier": "2026-12-30",
+  "date_fichier": "2026-12-31",
   "part_hors_financieres": 0.8162372320319519,
   "region": {
    "Amerique du Nord": 0.7072122962774474,
